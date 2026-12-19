@@ -1,0 +1,35 @@
+---
+title: "Technical requirements"
+---
+
+## All software used in editing
+
+1. Web browser
+2. Visual Studio Code
+1. git
+
+
+
+## Summary
+
+Users can participate in team editing in different roles, depending on their technical setup.
+
+
+### Role: consultant
+
+Consultants can read manuscripts online and take part in the team’s video chats. Requirements: a device (computer, tablet, phone) with internet access and:
+
+
+-  Web browser
+
+### Role: editor
+
+Editors can do everything consultants can do, plus they can directly edit the team’s XML documents and structured text files. Requirements: editors need
+
+
+- Web browser
+- Visual Studio Code, with Scholarly XML and Rainbow CSV extensions; if collaborating remotely (e.g. via Zoom), also install the LiveShare extension
+- Git (and an account on github)
+
+
+

@@ -1,0 +1,16 @@
+---
+title: "Homer Multitext project project: editor's guide"
+---
+
+
+## Overview
+
+This is an in-progress draft of the HMT project's guide for editors based on the guide used in summer, 2023.
+
+
+## Apps for editing HMT content
+
+`hmt-mom` (mandatory ongoing maintenance):
+
+- [the app running on github](https://neelsmith.github.io/hmt-apps/hmt-mom.html)
+- [docs](https://neelsmith.github.io/hmt-apps/docs/hmt-mom/)

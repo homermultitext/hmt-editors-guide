@@ -1,0 +1,11 @@
+---
+title: "History"
+---
+
+
+Main phases of development of this guide:
+
+- 2023 guide.
+- 2021 website for [on-line summer experience in 2021](https://homermultitext.github.io/hmt-se2021/).
+- 2020 guide
+- pre-2020 guide
