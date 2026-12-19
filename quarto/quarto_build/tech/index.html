@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-25">
+<meta name="dcterms.date" content="2026-12-19">
 
 <title>Technical requirements – hmt-editors-guide</title>
 <style>
@@ -96,6 +96,19 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
+  <li class="nav-item">
+    <span class="nav-link">
+<span class="menu-text">References</span>
+    </span>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../tech/index.html" aria-current="page"> 
+<span class="menu-text">Technology</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../history/index.html"> 
+<span class="menu-text">History</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item dropdown ">
@@ -127,15 +140,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#technical-requirements" id="toc-technical-requirements" class="nav-link active" data-scroll-target="#technical-requirements">Technical requirements</a>
-  <ul class="collapse">
+  <li><a href="#all-software-used-in-editing" id="toc-all-software-used-in-editing" class="nav-link active" data-scroll-target="#all-software-used-in-editing">All software used in editing</a></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a>
   <ul class="collapse">
   <li><a href="#role-consultant" id="toc-role-consultant" class="nav-link" data-scroll-target="#role-consultant">Role: consultant</a></li>
   <li><a href="#role-editor" id="toc-role-editor" class="nav-link" data-scroll-target="#role-editor">Role: editor</a></li>
-  <li><a href="#role-session-host" id="toc-role-session-host" class="nav-link" data-scroll-target="#role-session-host">Role: session host</a></li>
-  </ul></li>
-  <li><a href="#detailed-instructions" id="toc-detailed-instructions" class="nav-link" data-scroll-target="#detailed-instructions">Detailed instructions</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -156,7 +165,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 25, 2026</p>
+      <p class="date">December 19, 2026</p>
     </div>
   </div>
   
@@ -168,42 +177,32 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="technical-requirements" class="level1">
-<h1>Technical requirements</h1>
+<section id="all-software-used-in-editing" class="level2">
+<h2 class="anchored" data-anchor-id="all-software-used-in-editing">All software used in editing</h2>
+<ol type="1">
+<li>Web browser</li>
+<li>Visual Studio Code</li>
+<li>git</li>
+</ol>
+</section>
 <section id="summary" class="level2">
 <h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>Users can participate in team editing in different roles, depending on their technical setup.</p>
 <section id="role-consultant" class="level3">
 <h3 class="anchored" data-anchor-id="role-consultant">Role: consultant</h3>
 <p>Consultants can read manuscripts online and take part in the team’s video chats. Requirements: a device (computer, tablet, phone) with internet access and:</p>
-<ol type="1">
+<ul>
 <li>Web browser</li>
-</ol>
+</ul>
 </section>
 <section id="role-editor" class="level3">
 <h3 class="anchored" data-anchor-id="role-editor">Role: editor</h3>
 <p>Editors can do everything consultants can do, plus they can directly edit the team’s XML documents and structured text files. Requirements: editors need</p>
-<ol type="1">
+<ul>
 <li>Web browser</li>
-<li><a href="./vscode/">Visual Studio Code</a> with LiveShare extension</li>
-<li><a href="./github/">Account on github</a></li>
-</ol>
-</section>
-<section id="role-session-host" class="level3">
-<h3 class="anchored" data-anchor-id="role-session-host">Role: session host</h3>
-<p>Session hosts manage the team’s github repository, and run validation scripts to check the team’s editorial work. Requirements: session hosts need:</p>
-<ol type="1">
-<li>Web browser</li>
-<li><a href="./vscode/">Visual Studio Code</a> with LiveShare, Scholarly XML and Rainbow CSV extensions</li>
-<li><a href="./github/">Account on github</a></li>
-<li><a href="./git/">Git</a></li>
-<li><a href="./pluto/">Julia and Pluto notebooks</a></li>
-</ol>
-</section>
-</section>
-<section id="detailed-instructions" class="level2">
-<h2 class="anchored" data-anchor-id="detailed-instructions">Detailed instructions</h2>
-<p>Follow the links below to install and configure your software and <em>to test that your software is correctly installed</em>.</p>
+<li>Visual Studio Code, with Scholarly XML and Rainbow CSV extensions; if collaborating remotely (e.g.&nbsp;via Zoom), also install the LiveShare extension</li>
+<li>Git (and an account on github)</li>
+</ul>
 
 
 </section>
@@ -617,7 +616,7 @@ ul.task-list li input[type="checkbox"] {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><code>hmt-editors-guide</code>, website last updated November 25, 2026</p>
+<p><code>hmt-editors-guide</code>, website last updated December 19, 2026</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

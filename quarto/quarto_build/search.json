@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "Homer Multitext project project: editor’s guide",
     "section": "",
-    "text": "This is an in-progress draft in summer, 2023, of the HMT project’s guide for editors. It is derived from the website we used for our on-line summer experience in 2021.\n\nHelp us improve it by submitting corrections and suggestions on the project issue tracker."
+    "text": "This is an in-progress draft of the HMT project’s guide for editors based on the guide used in summer, 2023."
   },
   {
     "objectID": "index.html#overview",
     "href": "index.html#overview",
     "title": "Homer Multitext project project: editor’s guide",
     "section": "",
-    "text": "This is an in-progress draft in summer, 2023, of the HMT project’s guide for editors. It is derived from the website we used for our on-line summer experience in 2021.\n\nHelp us improve it by submitting corrections and suggestions on the project issue tracker."
+    "text": "This is an in-progress draft of the HMT project’s guide for editors based on the guide used in summer, 2023."
   },
   {
     "objectID": "index.html#preparation",
@@ -116,14 +116,14 @@
     "href": "tech/index.html",
     "title": "Technical requirements",
     "section": "",
-    "text": "Users can participate in team editing in different roles, depending on their technical setup.\n\n\nConsultants can read manuscripts online and take part in the team’s video chats. Requirements: a device (computer, tablet, phone) with internet access and:\n\nWeb browser\n\n\n\n\nEditors can do everything consultants can do, plus they can directly edit the team’s XML documents and structured text files. Requirements: editors need\n\nWeb browser\nVisual Studio Code with LiveShare extension\nAccount on github\n\n\n\n\nSession hosts manage the team’s github repository, and run validation scripts to check the team’s editorial work. Requirements: session hosts need:\n\nWeb browser\nVisual Studio Code with LiveShare, Scholarly XML and Rainbow CSV extensions\nAccount on github\nGit\nJulia and Pluto notebooks\n\n\n\n\n\nFollow the links below to install and configure your software and to test that your software is correctly installed."
+    "text": "Web browser\nVisual Studio Code\ngit"
   },
   {
     "objectID": "tech/index.html#summary",
     "href": "tech/index.html#summary",
     "title": "Technical requirements",
-    "section": "",
-    "text": "Users can participate in team editing in different roles, depending on their technical setup.\n\n\nConsultants can read manuscripts online and take part in the team’s video chats. Requirements: a device (computer, tablet, phone) with internet access and:\n\nWeb browser\n\n\n\n\nEditors can do everything consultants can do, plus they can directly edit the team’s XML documents and structured text files. Requirements: editors need\n\nWeb browser\nVisual Studio Code with LiveShare extension\nAccount on github\n\n\n\n\nSession hosts manage the team’s github repository, and run validation scripts to check the team’s editorial work. Requirements: session hosts need:\n\nWeb browser\nVisual Studio Code with LiveShare, Scholarly XML and Rainbow CSV extensions\nAccount on github\nGit\nJulia and Pluto notebooks"
+    "section": "Summary",
+    "text": "Summary\nUsers can participate in team editing in different roles, depending on their technical setup.\n\nRole: consultant\nConsultants can read manuscripts online and take part in the team’s video chats. Requirements: a device (computer, tablet, phone) with internet access and:\n\nWeb browser\n\n\n\nRole: editor\nEditors can do everything consultants can do, plus they can directly edit the team’s XML documents and structured text files. Requirements: editors need\n\nWeb browser\nVisual Studio Code, with Scholarly XML and Rainbow CSV extensions; if collaborating remotely (e.g. via Zoom), also install the LiveShare extension\nGit (and an account on github)"
   },
   {
     "objectID": "tech/index.html#detailed-instructions",
@@ -263,21 +263,33 @@
     "href": "references/index.html",
     "title": "References for editors",
     "section": "",
-    "text": "Be sure you can distinguish among URNs for text passages, manuscript pages, and images.\n\nIliad text\n\nVenetus B: urn:cts:greekLit:tlg0012.tlg001.msB:\n\nscholia text\n\nVenetus B: urn:cts:greekLit:tlg5026.msB.hmt:\n\nmanuscript pages\n\nVenetus B: urn:cite2:hmt:msB.v1:\n\n\n\nRequest URNs for new personal names, place names, etc using forms on the hmt-authlists repository\n\n\n\n\n\n\n\nalphabetic c haracters: alphabetic α-ω in upper or lower case. They may be combined with accents and/or breathings in the Unicode Greek range.\n\npunctuation:\n\nperiod = .\ncomma = ,\ninterrogation mark = ;\nhigh stop = :\nthe “second” or “doubled” grave accent (a punctuation mark occasionally included in Venetus B and Upsilon 1.1 to mark some kind of clausal or phrasal unit) = ⸌ (Unicode U+2e0c)\n“end-of-scholion/unit” marker: ⁑ (Unicode U+2015)\n“cross” marking change of unit: ‡ (Unicode U+2021)\n\nquantity:\n\nmacron = _ (underscore)\nbreve = ^\n\n“floating” characters: our manuscripts sometimes create combinations of accents, breathings and other marks that we do not encounter in modern typeset Greek, and that cannot be encoded with Unicode characters. In those cases where you may need to add an additional diacritic character, use the following encodings:\n-   \"floating\" diaeresis =  `+`\n\n\n\n\nOur XML markup falls in 4 tiers:\n\ntranscription level (or, editorial status): unclear, gaps, etc\ntokenization level: words, abbreviations, superlinear addtions, deletions, corrections, scribal multiforms, character strings\neditorial disambiguation level: named entities\ndiscourse disambiguation: quotations and citable references\n\nAt each level, the following TEI elements are allowed:\nTranscription level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nunclear\nThere are traces of a letter or letters, but not enough to be certain how to read them.\n&lt;unclear&gt;καὶ&lt;/unclear&gt;\nSome traces visible, you think the reading is καὶ\n\n\ngap\nLetters are missing or completely illegible due to damage\n&lt;gap/&gt;\nNote that gap is an empty element with no content,\n\n\ndel\nText deleted by scribe (e.g., with overdots)\nκαὶ &lt;del&gt;καὶ&lt;/del&gt;\nThe scribe deleted the second καὶ\n\n\nadd\nText added by script (eg, above line)\n&lt;add&gt;et&lt;/add&gt;\nκαὶ was not part of the original text but was added by the scribe\n\n\n\nTokenization level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nnum\nOne or more numeric characters.\n&lt;num value=\"2\"&gt;β&lt;/num&gt;\nPut the numeric value in the value attribute. Note that you should not tag number words like δύο!\n\n\nw\nWrap any word that is broken up by markup.\n&lt;w&gt;γέρ&lt;unclear&gt;ον&lt;/unclear&gt;τας&lt;/w&gt;\nThe letters ον are unclear, but we want our parser to recognize γέροντας as a single word.\n\n\nchoice containing abbr and expan\nText includes an abbreviation; you are including an expansion for it\n&lt;choice&gt;&lt;abbr&gt;μηρ&lt;/abbr&gt;&lt;expan&gt;μήτηρ&lt;/expan&gt;&lt;/choice&gt;\nThe scribe writes μηρ (perhaps including a distinct mark signaling an abbreviation); you interpret it to mean μήτηρ\n\n\nchoice containing sic and corr\nScribe deletes original reading, inserts a correction\n&lt;choice&gt;&lt;sic&gt;ὑπθετο&lt;/sic&gt;&lt;corr&gt;ὑπέθετο&lt;/corr&gt;&lt;/choice&gt;\nScribe orginally wrote ὑπθετο but changed the text to ὑπέθετο\n\n\nchoice containing orig and reg\nScribe offers an alternate second reading without deleting the original reading.\n&lt;choice&gt;&lt;orig&gt;σοι&lt;/orig&gt;&lt;reg&gt;τοί&lt;/reg&gt;&lt;/choice&gt;\nScribe wrote σοι in the main text, then added τοί as an alternative above it, but did not delete σοι.\n\n\n\nEditorial disambiguation level\nNamed entities with @n attribute with URN value:\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\npersName\nProper name of a person\n&lt;persName n=\"urn:cite2:hmt:persname.v1:pers1\"&gt;Ἀχιλλεύς&lt;/persName&gt;\nInclude a URN value in the n attribute\n\n\nplaceName\nProper name of a place (real or imaginary)\n&lt;placeName n=\"urn:cite2:hmt:place.v1:place6\"&gt;΅Ιλιον&lt;/placeName&gt;\nInclude a URN value in the n attribute\n\n\nrs, type = ethnic\nName of an ethnic group\n&lt;rs  @type=\"ethnic\" n=\"urn:cite2:hmt:place.v1:place96\"&gt;Ἀχαιῶν&lt;/rs&gt;\nInclude a URN value in the n attribrute\n\n\n\nDiscourse level\n\nq alone:\n\nquotation, work not extant\nquoted example of language. Test: you would not translate this when reading the text, e.g. explaining the declension of a noun by using another common Greek word as an example\n\ncit containing q and ref: quotation of extant work\ntitle with either CTS URN (extant work) or CITE2URN\nrs with type=\"waw\" quoted expression not parseable as a Greek word, e.g. “the letter σ”\n\n\n\n\nManuscripts like the Venetus B mark the presence of notes with numeric markers like modern footnotes. We record the occurrence of each mumeric marker in the Iliad text in a delimited-text table with five columns. You’ll find an example in the scholionmarkers.cex file of your repository’s collections directory. The five columns are:\n\n\nYou need to assign each scholion marker an identifier in the collection urn:cite2:hmt:vbmarkers.v1:. Use the convention PAGE_SCHOLION. For example, the fifth scholion on folio 51 recto will be urn:cite2:hmt:vbmarkers.v1:51r_5.\n\n\n\nIn the Venetus B, the markers are numeric values. Wrap your reading in a num element with a value attribute giving its numeric value. Example: &lt;num value=\"19\"&gt;ιθ&lt;/num&gt;\n\n\n\nUse the Image Citation Tool to identify where on the image you read the marker.\n\n\n\nGive the URN for the scholion this marker corresponds to. Example: this URN refers to the fifth scholion on page 51r of the Venetus B manuscript: urn:cts:greekLit:tlg5026.msB.hmt:4.51r_5\n\n\n\nThe final column should give the URN for the Iliad line the marker is attached to. Include at the end of this URN a subreference: an @ sign followed by the text of the word the scholion is above. Marker urn:cite2:hmt:vbmarkers.v1:51r_5, for example, is above the first word of Iliad 4.1, οἱ, so the URN will be urn:cts:greekLit:tlg0012.tlg001.msB:4.1@οἱ\n\n\n\n\nHyphens (the ὑφ’ ἕν) are used to indicate that the marked text is taken together (e.g., as a single word). We record the presence of hyphens in delimtited-text files.\n\nInstructions TBA."
+    "text": "XML usage\nvalid Unicode code points\ncitation by URN\nindexing text passages to images\nindexing scholion markers in manuscripts like the Venetus B and the Escorial Upsilon 1.1",
+    "crumbs": [
+      "References",
+      "References for editors"
+    ]
   },
   {
     "objectID": "references/index.html#examples-of-urns",
     "href": "references/index.html#examples-of-urns",
     "title": "References for editors",
     "section": "",
-    "text": "Be sure you can distinguish among URNs for text passages, manuscript pages, and images.\n\nIliad text\n\nVenetus B: urn:cts:greekLit:tlg0012.tlg001.msB:\n\nscholia text\n\nVenetus B: urn:cts:greekLit:tlg5026.msB.hmt:\n\nmanuscript pages\n\nVenetus B: urn:cite2:hmt:msB.v1:\n\n\n\nRequest URNs for new personal names, place names, etc using forms on the hmt-authlists repository"
+    "text": "Be sure you can distinguish among URNs for text passages, manuscript pages, and images.\n\nIliad text\n\nVenetus B: urn:cts:greekLit:tlg0012.tlg001.msB:\n\nscholia text\n\nVenetus B: urn:cts:greekLit:tlg5026.msB.hmt:\n\nmanuscript pages\n\nVenetus B: urn:cite2:hmt:msB.v1:\n\n\n\nRequest URNs for new personal names, place names, etc using forms on the hmt-authlists repository",
+    "crumbs": [
+      "References",
+      "References for editors"
+    ]
   },
   {
     "objectID": "references/index.html#xml-usage",
     "href": "references/index.html#xml-usage",
     "title": "References for editors",
-    "section": "",
-    "text": "alphabetic c haracters: alphabetic α-ω in upper or lower case. They may be combined with accents and/or breathings in the Unicode Greek range.\n\npunctuation:\n\nperiod = .\ncomma = ,\ninterrogation mark = ;\nhigh stop = :\nthe “second” or “doubled” grave accent (a punctuation mark occasionally included in Venetus B and Upsilon 1.1 to mark some kind of clausal or phrasal unit) = ⸌ (Unicode U+2e0c)\n“end-of-scholion/unit” marker: ⁑ (Unicode U+2015)\n“cross” marking change of unit: ‡ (Unicode U+2021)\n\nquantity:\n\nmacron = _ (underscore)\nbreve = ^\n\n“floating” characters: our manuscripts sometimes create combinations of accents, breathings and other marks that we do not encounter in modern typeset Greek, and that cannot be encoded with Unicode characters. In those cases where you may need to add an additional diacritic character, use the following encodings:\n-   \"floating\" diaeresis =  `+`\n\n\n\n\nOur XML markup falls in 4 tiers:\n\ntranscription level (or, editorial status): unclear, gaps, etc\ntokenization level: words, abbreviations, superlinear addtions, deletions, corrections, scribal multiforms, character strings\neditorial disambiguation level: named entities\ndiscourse disambiguation: quotations and citable references\n\nAt each level, the following TEI elements are allowed:\nTranscription level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nunclear\nThere are traces of a letter or letters, but not enough to be certain how to read them.\n&lt;unclear&gt;καὶ&lt;/unclear&gt;\nSome traces visible, you think the reading is καὶ\n\n\ngap\nLetters are missing or completely illegible due to damage\n&lt;gap/&gt;\nNote that gap is an empty element with no content,\n\n\ndel\nText deleted by scribe (e.g., with overdots)\nκαὶ &lt;del&gt;καὶ&lt;/del&gt;\nThe scribe deleted the second καὶ\n\n\nadd\nText added by script (eg, above line)\n&lt;add&gt;et&lt;/add&gt;\nκαὶ was not part of the original text but was added by the scribe\n\n\n\nTokenization level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nnum\nOne or more numeric characters.\n&lt;num value=\"2\"&gt;β&lt;/num&gt;\nPut the numeric value in the value attribute. Note that you should not tag number words like δύο!\n\n\nw\nWrap any word that is broken up by markup.\n&lt;w&gt;γέρ&lt;unclear&gt;ον&lt;/unclear&gt;τας&lt;/w&gt;\nThe letters ον are unclear, but we want our parser to recognize γέροντας as a single word.\n\n\nchoice containing abbr and expan\nText includes an abbreviation; you are including an expansion for it\n&lt;choice&gt;&lt;abbr&gt;μηρ&lt;/abbr&gt;&lt;expan&gt;μήτηρ&lt;/expan&gt;&lt;/choice&gt;\nThe scribe writes μηρ (perhaps including a distinct mark signaling an abbreviation); you interpret it to mean μήτηρ\n\n\nchoice containing sic and corr\nScribe deletes original reading, inserts a correction\n&lt;choice&gt;&lt;sic&gt;ὑπθετο&lt;/sic&gt;&lt;corr&gt;ὑπέθετο&lt;/corr&gt;&lt;/choice&gt;\nScribe orginally wrote ὑπθετο but changed the text to ὑπέθετο\n\n\nchoice containing orig and reg\nScribe offers an alternate second reading without deleting the original reading.\n&lt;choice&gt;&lt;orig&gt;σοι&lt;/orig&gt;&lt;reg&gt;τοί&lt;/reg&gt;&lt;/choice&gt;\nScribe wrote σοι in the main text, then added τοί as an alternative above it, but did not delete σοι.\n\n\n\nEditorial disambiguation level\nNamed entities with @n attribute with URN value:\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\npersName\nProper name of a person\n&lt;persName n=\"urn:cite2:hmt:persname.v1:pers1\"&gt;Ἀχιλλεύς&lt;/persName&gt;\nInclude a URN value in the n attribute\n\n\nplaceName\nProper name of a place (real or imaginary)\n&lt;placeName n=\"urn:cite2:hmt:place.v1:place6\"&gt;΅Ιλιον&lt;/placeName&gt;\nInclude a URN value in the n attribute\n\n\nrs, type = ethnic\nName of an ethnic group\n&lt;rs  @type=\"ethnic\" n=\"urn:cite2:hmt:place.v1:place96\"&gt;Ἀχαιῶν&lt;/rs&gt;\nInclude a URN value in the n attribrute\n\n\n\nDiscourse level\n\nq alone:\n\nquotation, work not extant\nquoted example of language. Test: you would not translate this when reading the text, e.g. explaining the declension of a noun by using another common Greek word as an example\n\ncit containing q and ref: quotation of extant work\ntitle with either CTS URN (extant work) or CITE2URN\nrs with type=\"waw\" quoted expression not parseable as a Greek word, e.g. “the letter σ”\n\n\n\n\nManuscripts like the Venetus B mark the presence of notes with numeric markers like modern footnotes. We record the occurrence of each mumeric marker in the Iliad text in a delimited-text table with five columns. You’ll find an example in the scholionmarkers.cex file of your repository’s collections directory. The five columns are:\n\n\nYou need to assign each scholion marker an identifier in the collection urn:cite2:hmt:vbmarkers.v1:. Use the convention PAGE_SCHOLION. For example, the fifth scholion on folio 51 recto will be urn:cite2:hmt:vbmarkers.v1:51r_5.\n\n\n\nIn the Venetus B, the markers are numeric values. Wrap your reading in a num element with a value attribute giving its numeric value. Example: &lt;num value=\"19\"&gt;ιθ&lt;/num&gt;\n\n\n\nUse the Image Citation Tool to identify where on the image you read the marker.\n\n\n\nGive the URN for the scholion this marker corresponds to. Example: this URN refers to the fifth scholion on page 51r of the Venetus B manuscript: urn:cts:greekLit:tlg5026.msB.hmt:4.51r_5\n\n\n\nThe final column should give the URN for the Iliad line the marker is attached to. Include at the end of this URN a subreference: an @ sign followed by the text of the word the scholion is above. Marker urn:cite2:hmt:vbmarkers.v1:51r_5, for example, is above the first word of Iliad 4.1, οἱ, so the URN will be urn:cts:greekLit:tlg0012.tlg001.msB:4.1@οἱ\n\n\n\n\nHyphens (the ὑφ’ ἕν) are used to indicate that the marked text is taken together (e.g., as a single word). We record the presence of hyphens in delimtited-text files.\n\nInstructions TBA."
+    "section": "XML usage",
+    "text": "XML usage\n\nIndexing scholion markers\nManuscripts like the Venetus B mark the presence of notes with numeric markers like modern footnotes. We record the occurrence of each mumeric marker in the Iliad text in a delimited-text table with five columns. You’ll find an example in the scholionmarkers.cex file of your repository’s collections directory. The five columns are:\n\n1. Identify the marker\nYou need to assign each scholion marker an identifier in the collection urn:cite2:hmt:vbmarkers.v1:. Use the convention PAGE_SCHOLION. For example, the fifth scholion on folio 51 recto will be urn:cite2:hmt:vbmarkers.v1:51r_5.\n\n\n2. Transcribe the text of the marker\nIn the Venetus B, the markers are numeric values. Wrap your reading in a num element with a value attribute giving its numeric value. Example: &lt;num value=\"19\"&gt;ιθ&lt;/num&gt;\n\n\n3. Image\nUse the Image Citation Tool to identify where on the image you read the marker.\n\n\n4. Scholion\nGive the URN for the scholion this marker corresponds to. Example: this URN refers to the fifth scholion on page 51r of the Venetus B manuscript: urn:cts:greekLit:tlg5026.msB.hmt:4.51r_5\n\n\n5. Iliad passage with subreference\nThe final column should give the URN for the Iliad line the marker is attached to. Include at the end of this URN a subreference: an @ sign followed by the text of the word the scholion is above. Marker urn:cite2:hmt:vbmarkers.v1:51r_5, for example, is above the first word of Iliad 4.1, οἱ, so the URN will be urn:cts:greekLit:tlg0012.tlg001.msB:4.1@οἱ\n\n\n\nIndexing hyphens\nHyphens (the ὑφ’ ἕν) are used to indicate that the marked text is taken together (e.g., as a single word). We record the presence of hyphens in delimtited-text files.\n\nInstructions TBA.",
+    "crumbs": [
+      "References",
+      "References for editors"
+    ]
   },
   {
     "objectID": "workflow/committing/index.html",
@@ -481,5 +493,158 @@
     "title": "Visual Studio Code",
     "section": "",
     "text": "Visual Studio Code has a plethora of extensions you can add for specific kinds of editing. To add an extension, first select from the column of icons on the far left of your VS Code window the “Extensions” icon that looks like four puzzle pieces (illustrated here). Then search for the name of the extension you want to add. (Here we have searched for “Scholarly XML”.)\n\n\n\nExtensions mode\n\n\nWe will use three extensions in our editing:\n\nLive Share\nScholarly XML\nRainbow CSV\n\nFollow the links below for details on installing and configuring each extension."
+  },
+  {
+    "objectID": "history/index.html",
+    "href": "history/index.html",
+    "title": "History",
+    "section": "",
+    "text": "Main phases of development of this guide:\n\n2023 guide.\n2021 website for on-line summer experience in 2021.\n2020 guide\npre-2020 guide"
+  },
+  {
+    "objectID": "index.html#apps-for-editing-hmt-content",
+    "href": "index.html#apps-for-editing-hmt-content",
+    "title": "Homer Multitext project project: editor’s guide",
+    "section": "Apps for editing HMT content",
+    "text": "Apps for editing HMT content\nhmt-mom (mandatory ongoing maintenance):\n\nthe app running on github\ndocs"
+  },
+  {
+    "objectID": "tech/index.html#all-software-used-in-editing",
+    "href": "tech/index.html#all-software-used-in-editing",
+    "title": "Technical requirements",
+    "section": "",
+    "text": "Web browser\nVisual Studio Code\ngit"
+  },
+  {
+    "objectID": "references/charset/index.html",
+    "href": "references/charset/index.html",
+    "title": "Valid code points",
+    "section": "",
+    "text": "Summarized by Unicode block:",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/charset/index.html#basic-latin",
+    "href": "references/charset/index.html#basic-latin",
+    "title": "Valid code points",
+    "section": "Basic Latin",
+    "text": "Basic Latin\nThis block provides a few punctuation characters.\n\n\n\nCode point(s)\nNotes\n\n\n\n\nU+0020\nspace\n\n\nU+0027\napostrophe = Greek elision\n\n\nU+002B\nplus sign = “floating” diaeresis.\n\n\nU+002C\ncomma\n\n\nU+002E\nfull stop\n\n\nU+003A\ncolon = Greek high dot\n\n\nU+005E\ncircumflex = breve\n\n\nU+005F\nunderscore = macron\n\n\n\nThese count as part of a lexical token:\n\nplus sign, circumflex, underscore",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/charset/index.html#latin-1-supplement",
+    "href": "references/charset/index.html#latin-1-supplement",
+    "title": "Valid code points",
+    "section": "Latin-1 Supplement",
+    "text": "Latin-1 Supplement\n\n\n\nCode point(s)\nNotes\n\n\n\n\nU+00B6\npilcrow = paragraph break (used in Proclus Chrestomathy)",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/charset/index.html#greek-and-coptic",
+    "href": "references/charset/index.html#greek-and-coptic",
+    "title": "Valid code points",
+    "section": "Greek and Coptic",
+    "text": "Greek and Coptic\nThis block provides the Greek question mark, and basic alphabetic characters. HMT editions accept the precomposed vowel characters with Modern Greek tonos.\n\n\n\nCode point(s)\nNotes\n\n\n\n\nU+037E\nGreek question mark. NB: this is not Latin semicolon.\n\n\nU+0386, U+0388-U+038A, U+03C, U+03E, U+03F\n\n\n\nU+0390 - U+03A1\n\n\n\nU+03A3 - U+3CE",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/charset/index.html#greek-extended",
+    "href": "references/charset/index.html#greek-extended",
+    "title": "Valid code points",
+    "section": "Greek Extended",
+    "text": "Greek Extended\nPrecomposed Greek vowels with accent, breathing, and iota subscript combinations not present in Modern Greek.\n\n\n\nCode point(s)\nNotes\n\n\n\n\nU+1F00-U+1F15\n\n\n\nU+1F18-U+1F1D\n\n\n\nU+1F20-U+1F45\n\n\n\nU+1F48-U+1F4D\n\n\n\nU+1F50-U+1F57\n\n\n\nU+1F59, U+1F5B, U+1F5D\n\n\n\nU+1F5F-U+1F7D\n\n\n\nU+1F80-U+1FB4\n\n\n\nU+1FB6-U+1FBC\n\n\n\nU+1FC2-U+1FC4\n\n\n\nU+1FC6-U+1FCC\n\n\n\nU+1FD2-U+1FD3\n\n\n\nU+1FD6-U+1FDB\n\n\n\nU+1FE2-U+1FEC\n\n\n\nU+1FF2-U+1FF4\n\n\n\nU+1FF6-U+1FFC",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/charset/index.html#general-punctuation",
+    "href": "references/charset/index.html#general-punctuation",
+    "title": "Valid code points",
+    "section": "General Punctuation",
+    "text": "General Punctuation\n\n\n\nCode point(s)\nNotes\n\n\n\n\nU+2021\nDouble dagger Scholia only\n\n\nU+2051\nDouble asterisks = end of scholion marker Scholia only",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/charset/index.html#supplemental-punctuation",
+    "href": "references/charset/index.html#supplemental-punctuation",
+    "title": "Valid code points",
+    "section": "Supplemental Punctuation",
+    "text": "Supplemental Punctuation\n\n\n\n\n\n\n\nCode point(s)\nNotes\n\n\n\n\nU+2E0C\nOmission bracket. NB: this is not equivalent to “grave accent” (back tick) U+0060.\n\n\n\nThis counts as part of a token.",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/charset/index.html#miscellaneous-symbols",
+    "href": "references/charset/index.html#miscellaneous-symbols",
+    "title": "Valid code points",
+    "section": "Miscellaneous Symbols",
+    "text": "Miscellaneous Symbols\n\n\n\nCode point(s)\nNotes\n\n\n\n\nU+263E-U+2653\nAstrological symbols Scholia only",
+    "crumbs": [
+      "References",
+      "Valid code points"
+    ]
+  },
+  {
+    "objectID": "references/tei/index.html",
+    "href": "references/tei/index.html",
+    "title": "TEI XML usage",
+    "section": "",
+    "text": "Concise summary of XML usage\nOur XML markup falls in 4 tiers:\n\ntranscription level (or, editorial status): unclear, gaps, etc\ntokenization level: words, abbreviations, superlinear addtions, deletions, corrections, scribal multiforms, character strings\neditorial disambiguation level: named entities\ndiscourse disambiguation: quotations and citable references\n\nAt each level, the following TEI elements are allowed:\nTranscription level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nunclear\nThere are traces of a letter or letters, but not enough to be certain how to read them.\n&lt;unclear&gt;καὶ&lt;/unclear&gt;\nSome traces visible, you think the reading is καὶ\n\n\ngap\nLetters are missing or completely illegible due to damage\n&lt;gap/&gt;\nNote that gap is an empty element with no content,\n\n\ndel\nText deleted by scribe (e.g., with overdots)\nκαὶ &lt;del&gt;καὶ&lt;/del&gt;\nThe scribe deleted the second καὶ\n\n\nadd\nText added by script (eg, above line)\n&lt;add&gt;et&lt;/add&gt;\nκαὶ was not part of the original text but was added by the scribe\n\n\n\nTokenization level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nnum\nOne or more numeric characters.\n&lt;num value=\"2\"&gt;β&lt;/num&gt;\nPut the numeric value in the value attribute. Note that you should not tag number words like δύο!\n\n\nw\nWrap any word that is broken up by markup.\n&lt;w&gt;γέρ&lt;unclear&gt;ον&lt;/unclear&gt;τας&lt;/w&gt;\nThe letters ον are unclear, but we want our parser to recognize γέροντας as a single word.\n\n\nchoice containing abbr and expan\nText includes an abbreviation; you are including an expansion for it\n&lt;choice&gt;&lt;abbr&gt;μηρ&lt;/abbr&gt;&lt;expan&gt;μήτηρ&lt;/expan&gt;&lt;/choice&gt;\nThe scribe writes μηρ (perhaps including a distinct mark signaling an abbreviation); you interpret it to mean μήτηρ\n\n\nchoice containing sic and corr\nScribe deletes original reading, inserts a correction\n&lt;choice&gt;&lt;sic&gt;ὑπθετο&lt;/sic&gt;&lt;corr&gt;ὑπέθετο&lt;/corr&gt;&lt;/choice&gt;\nScribe orginally wrote ὑπθετο but changed the text to ὑπέθετο\n\n\nchoice containing orig and reg\nScribe offers an alternate second reading without deleting the original reading.\n&lt;choice&gt;&lt;orig&gt;σοι&lt;/orig&gt;&lt;reg&gt;τοί&lt;/reg&gt;&lt;/choice&gt;\nScribe wrote σοι in the main text, then added τοί as an alternative above it, but did not delete σοι.\n\n\n\nEditorial disambiguation level\nNamed entities with @n attribute with URN value:\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\npersName\nProper name of a person\n&lt;persName n=\"urn:cite2:hmt:persname.v1:pers1\"&gt;Ἀχιλλεύς&lt;/persName&gt;\nInclude a URN value in the n attribute\n\n\nplaceName\nProper name of a place (real or imaginary)\n&lt;placeName n=\"urn:cite2:hmt:place.v1:place6\"&gt;΅Ιλιον&lt;/placeName&gt;\nInclude a URN value in the n attribute\n\n\nrs, type = ethnic\nName of an ethnic group\n&lt;rs  @type=\"ethnic\" n=\"urn:cite2:hmt:place.v1:place96\"&gt;Ἀχαιῶν&lt;/rs&gt;\nInclude a URN value in the n attribrute\n\n\n\nDiscourse level\n\nq alone:\n\nquotation, work not extant\nquoted example of language. Test: you would not translate this when reading the text, e.g. explaining the declension of a noun by using another common Greek word as an example\n\ncit containing q and ref: quotation of extant work\ntitle with either CTS URN (extant work) or CITE2URN\nrs with type=\"waw\" quoted expression not parseable as a Greek word, e.g. “the letter σ”",
+    "crumbs": [
+      "References",
+      "TEI XML usage"
+    ]
+  },
+  {
+    "objectID": "references/dse/index.html",
+    "href": "references/dse/index.html",
+    "title": "Indexing text to images",
+    "section": "",
+    "text": "TBA",
+    "crumbs": [
+      "References",
+      "Indexing text to images"
+    ]
+  },
+  {
+    "objectID": "references/urns/index.html",
+    "href": "references/urns/index.html",
+    "title": "Citation by URNs",
+    "section": "",
+    "text": "All references to citable objects and passages of texts is by URN.Be sure you can distinguish among URNs for text passages, manuscript pages, and images.\n\nIliad text\n\nVenetus B: urn:cts:greekLit:tlg0012.tlg001.msB:\n\nscholia text\n\nVenetus B: urn:cts:greekLit:tlg5026.msB.hmt:\n\nmanuscript pages\n\nVenetus B: urn:cite2:hmt:msB.v1:\n\n\n\nRequest URNs for new personal names, place names, etc using forms on the hmt-authlists repository",
+    "crumbs": [
+      "References",
+      "Citation by URNs"
+    ]
+  },
+  {
+    "objectID": "references/scholionmarkers/index.html",
+    "href": "references/scholionmarkers/index.html",
+    "title": "Indexing scholion markers",
+    "section": "",
+    "text": "Manuscripts like the Venetus B mark the presence of notes with numeric markers like modern footnotes. We record the occurrence of each mumeric marker in the Iliad text in a delimited-text table with five columns. You’ll find an example in the scholionmarkers.cex file of your repository’s collections directory. The five columns are:\n\n1. Identify the marker\nYou need to assign each scholion marker an identifier in the collection urn:cite2:hmt:vbmarkers.v1:. Use the convention PAGE_SCHOLION. For example, the fifth scholion on folio 51 recto will be urn:cite2:hmt:vbmarkers.v1:51r_5.\n\n\n2. Transcribe the text of the marker\nIn the Venetus B, the markers are numeric values. Wrap your reading in a num element with a value attribute giving its numeric value. Example: &lt;num value=\"19\"&gt;ιθ&lt;/num&gt;\n\n\n3. Image\nUse the Image Citation Tool to identify where on the image you read the marker.\n\n\n4. Scholion\nGive the URN for the scholion this marker corresponds to. Example: this URN refers to the fifth scholion on page 51r of the Venetus B manuscript: urn:cts:greekLit:tlg5026.msB.hmt:4.51r_5\n\n\n5. Iliad passage with subreference\nThe final column should give the URN for the Iliad line the marker is attached to. Include at the end of this URN a subreference: an @ sign followed by the text of the word the scholion is above. Marker urn:cite2:hmt:vbmarkers.v1:51r_5, for example, is above the first word of Iliad 4.1, οἱ, so the URN will be urn:cts:greekLit:tlg0012.tlg001.msB:4.1@οἱ\n\n\nIndexing hyphens\nHyphens (the ὑφ’ ἕν) are used to indicate that the marked text is taken together (e.g., as a single word). We record the presence of hyphens in delimtited-text files.\n\nInstructions TBA.",
+    "crumbs": [
+      "References",
+      "Indexing scholion markers"
+    ]
   }
 ]

@@ -1,0 +1,13 @@
+---
+title: "References for editors"
+---
+
+
+
+- [XML usage](./tei/)
+- valid [Unicode code points](./charset/)
+- [citation by URN](./urns/)
+- indexing text passages to images
+- [indexing *scholion* markers](./scholionmarkers/) in manuscripts like the Venetus B and the Escorial Upsilon 1.1
+
+

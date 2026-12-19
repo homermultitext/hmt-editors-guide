@@ -25,9 +25,13 @@ website:
   navbar:
     background: primary
     search: true
-    left:
-      - text: "Home"
-        file: index.qmd        
+    left:  
+      - text: "References"
+        file: references/index.qmd
+      - text: "Technology" 
+        file: tech/index.qmd
+      - text: "History" 
+        file: history/index.qmd
      
     right:
       - icon: person-circle
@@ -35,4 +39,14 @@ website:
           - text: "hmt-editors-guide on github"
             href: https://github.com/homermultitext/hmt-editors-guide
         aria-label: Home 
-  
+
+  sidebar:
+      - title: "References"
+        contents:
+          - references/index.qmd
+          - "---"
+          - references/tei/index.qmd
+          - references/urns/index.qmd
+          - references/charset/index.qmd
+          - references/dse/index.qmd
+          - references/scholionmarkers/index.qmd

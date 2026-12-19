@@ -1,0 +1,17 @@
+---
+title: "Citation by URNs"
+---
+
+All references to citable objects and passages of texts is by URN.Be sure you can distinguish among URNs for text passages, manuscript pages, and images.
+
+- *Iliad* text
+    - Venetus B: `urn:cts:greekLit:tlg0012.tlg001.msB:`
+- scholia text
+    - Venetus B: `urn:cts:greekLit:tlg5026.msB.hmt:`
+- manuscript pages
+    - Venetus B: `urn:cite2:hmt:msB.v1:`
+
+
+
+
+> Request URNs for new personal names, place names, etc using forms on the [`hmt-authlists` repository](https://github.com/homermultitext/hmt-authlists)
