@@ -1,0 +1,485 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Homer Multitext project project: editor’s guide",
+    "section": "",
+    "text": "This is an in-progress draft in summer, 2023, of the HMT project’s guide for editors. It is derived from the website we used for our on-line summer experience in 2021.\n\nHelp us improve it by submitting corrections and suggestions on the project issue tracker."
+  },
+  {
+    "objectID": "index.html#overview",
+    "href": "index.html#overview",
+    "title": "Homer Multitext project project: editor’s guide",
+    "section": "",
+    "text": "This is an in-progress draft in summer, 2023, of the HMT project’s guide for editors. It is derived from the website we used for our on-line summer experience in 2021.\n\nHelp us improve it by submitting corrections and suggestions on the project issue tracker."
+  },
+  {
+    "objectID": "index.html#preparation",
+    "href": "index.html#preparation",
+    "title": "Homer Multitext project project: editor’s guide",
+    "section": "Preparation",
+    "text": "Preparation\nPlease follow the instructions on this page to install the software we use."
+  },
+  {
+    "objectID": "index.html#dashboards-hosted-on-homermultitext.org",
+    "href": "index.html#dashboards-hosted-on-homermultitext.org",
+    "title": "Homer Multitext project project: editor’s guide",
+    "section": "Dashboards hosted on homermultitext.org",
+    "text": "Dashboards hosted on homermultitext.org\n\nSearch HMT authority lists\nFind MS pages by Iliad reference\nAlphabetic search of edited texts\nCodex browser\nImage lightbox"
+  },
+  {
+    "objectID": "tech/git/index.html",
+    "href": "tech/git/index.html",
+    "title": "Git",
+    "section": "",
+    "text": "git keeps track of changes that editors make on collaborative projects. This version control makes it possible for contributors to work on a project anywhere from any location without overwriting other contributors’ work.\n\n\n\n\n\n\ncreate an account on github\ninstall VS Code\n\n\n\n\nFirst, see if you already have git on your system.\n\nIn VS Code, from the Terminal menu, choose New Terminal. A new frame will open; at its prompt, enter git --version. If you see an answer reporting a version of git, then it’s already installed. You can proceed to configuring your setup. Your session might look something like this. \nIf you see a message like “not found”, then download and install git for your operating system\n\n\n\n\nAt the terminal prompt in VS Code, run the following two commands. Include the quotation marks, but replace YOUR REAL NAME and EMAIL YOU USED FOR GITHUB with your name and email.\ngit config --global user.name \"YOUR REAL NAME\"\ngit config --global user.email \"EMAIL YOU USED FOR GITHUB\"\n\n\n\n\nIn VS Code, open the Preferences/Settings menu (under Code on OS X, or File on Windows). (You can also do this by typing command+,.)\nSearch for “github,” and make sure that the box for Github Authentication is checked. You should be good to go!\n\n\n\ngit check"
+  },
+  {
+    "objectID": "tech/git/index.html#what-it-does",
+    "href": "tech/git/index.html#what-it-does",
+    "title": "Git",
+    "section": "",
+    "text": "git keeps track of changes that editors make on collaborative projects. This version control makes it possible for contributors to work on a project anywhere from any location without overwriting other contributors’ work."
+  },
+  {
+    "objectID": "tech/git/index.html#install-and-configure-git",
+    "href": "tech/git/index.html#install-and-configure-git",
+    "title": "Git",
+    "section": "",
+    "text": "create an account on github\ninstall VS Code\n\n\n\n\nFirst, see if you already have git on your system.\n\nIn VS Code, from the Terminal menu, choose New Terminal. A new frame will open; at its prompt, enter git --version. If you see an answer reporting a version of git, then it’s already installed. You can proceed to configuring your setup. Your session might look something like this. \nIf you see a message like “not found”, then download and install git for your operating system\n\n\n\n\nAt the terminal prompt in VS Code, run the following two commands. Include the quotation marks, but replace YOUR REAL NAME and EMAIL YOU USED FOR GITHUB with your name and email.\ngit config --global user.name \"YOUR REAL NAME\"\ngit config --global user.email \"EMAIL YOU USED FOR GITHUB\""
+  },
+  {
+    "objectID": "tech/git/index.html#test-your-installation-of-git",
+    "href": "tech/git/index.html#test-your-installation-of-git",
+    "title": "Git",
+    "section": "",
+    "text": "In VS Code, open the Preferences/Settings menu (under Code on OS X, or File on Windows). (You can also do this by typing command+,.)\nSearch for “github,” and make sure that the box for Github Authentication is checked. You should be good to go!\n\n\n\ngit check"
+  },
+  {
+    "objectID": "tech/vscode/scholarlyxml/index.html",
+    "href": "tech/vscode/scholarlyxml/index.html",
+    "title": "Scholarly XML extension",
+    "section": "",
+    "text": "We encode our editions of texts in the eXentsible Markup Language (XML). We use the Scholarly XML extension in VS Code to validate your XML against the standards of the Text Encoding Initiative (TEI).\n\n\n\n\nFrom the exension mode in VS Code (“puzzle pieces” icon), install the Scholarly XML extension\n\nNo additional configuration is necessary.\n\n\n\nCreate a test document:\n\nCreate a new document in VS Code. Save it with a filename ending in .xml\nPaste the following text into your document and save it.\n\n&lt;?xml version=\"1.0\" encoding=\"UTF-8\"?&gt;\n&lt;?xml-model\n  href=\"https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng\"\n  schematypens=\"http://relaxng.org/ns/structure/1.0\"\n  type=\"application/xml\"?&gt;\n&lt;TEI xmlns=\"http://www.tei-c.org/ns/1.0\" /&gt;\nValidate your test document:\n\nFrom the View menu, choose Command Palette (or use the shortcut command-shift-P).\nStart typing “Scholarly XML” until you see a menu option to validate XML with associated RELAX NG schema\n\n\n\n\nvalidate\n\n\nAfter you choose that option, check the bottom of your editing window. You should see an indication that you have an error, like this.\n\n\n\nnope"
+  },
+  {
+    "objectID": "tech/vscode/scholarlyxml/index.html#what-it-does",
+    "href": "tech/vscode/scholarlyxml/index.html#what-it-does",
+    "title": "Scholarly XML extension",
+    "section": "",
+    "text": "We encode our editions of texts in the eXentsible Markup Language (XML). We use the Scholarly XML extension in VS Code to validate your XML against the standards of the Text Encoding Initiative (TEI)."
+  },
+  {
+    "objectID": "tech/vscode/scholarlyxml/index.html#install",
+    "href": "tech/vscode/scholarlyxml/index.html#install",
+    "title": "Scholarly XML extension",
+    "section": "",
+    "text": "From the exension mode in VS Code (“puzzle pieces” icon), install the Scholarly XML extension\n\nNo additional configuration is necessary."
+  },
+  {
+    "objectID": "tech/vscode/scholarlyxml/index.html#testing-your-installation-of-scholarly-xml",
+    "href": "tech/vscode/scholarlyxml/index.html#testing-your-installation-of-scholarly-xml",
+    "title": "Scholarly XML extension",
+    "section": "",
+    "text": "Create a test document:\n\nCreate a new document in VS Code. Save it with a filename ending in .xml\nPaste the following text into your document and save it.\n\n&lt;?xml version=\"1.0\" encoding=\"UTF-8\"?&gt;\n&lt;?xml-model\n  href=\"https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng\"\n  schematypens=\"http://relaxng.org/ns/structure/1.0\"\n  type=\"application/xml\"?&gt;\n&lt;TEI xmlns=\"http://www.tei-c.org/ns/1.0\" /&gt;\nValidate your test document:\n\nFrom the View menu, choose Command Palette (or use the shortcut command-shift-P).\nStart typing “Scholarly XML” until you see a menu option to validate XML with associated RELAX NG schema\n\n\n\n\nvalidate\n\n\nAfter you choose that option, check the bottom of your editing window. You should see an indication that you have an error, like this.\n\n\n\nnope"
+  },
+  {
+    "objectID": "tech/vscode/liveshare/index.html",
+    "href": "tech/vscode/liveshare/index.html",
+    "title": "Live Share extension",
+    "section": "",
+    "text": "The “Live Share” extension allows us to edit colaborate in an editing session over the internet. It might feel a little like a shared Google Doc, but instead of sharing one document, Live Share lets us share the entire editing session, so team members can work together on all the documents we create in editing a manuscript.\n\n\n\n\nFrom the exension mode in VS Code (“puzzle pieces” icon), install the “Live Share” extension\n\n\n\nYou may see a welcome message like this when you install Live Share.\n&gt; We recommend that you do not choose the “Share now” option.\nIn our first zoom session, we will learn how to share an editing session using your github ID to authenticate to Live Share. Before we can do that, you will need to establish a github account.\n\n\n\nLive share\n\n\n\n\n\n\nIn the ribbon at the bottom of your VS Code window, you should see a “Live Share” label (red arrow in the illustration above). If you do, you have correctly installed the Live Share extension."
+  },
+  {
+    "objectID": "tech/vscode/liveshare/index.html#what-it-does",
+    "href": "tech/vscode/liveshare/index.html#what-it-does",
+    "title": "Live Share extension",
+    "section": "",
+    "text": "The “Live Share” extension allows us to edit colaborate in an editing session over the internet. It might feel a little like a shared Google Doc, but instead of sharing one document, Live Share lets us share the entire editing session, so team members can work together on all the documents we create in editing a manuscript."
+  },
+  {
+    "objectID": "tech/vscode/liveshare/index.html#install-and-configure",
+    "href": "tech/vscode/liveshare/index.html#install-and-configure",
+    "title": "Live Share extension",
+    "section": "",
+    "text": "From the exension mode in VS Code (“puzzle pieces” icon), install the “Live Share” extension\n\n\n\nYou may see a welcome message like this when you install Live Share.\n&gt; We recommend that you do not choose the “Share now” option.\nIn our first zoom session, we will learn how to share an editing session using your github ID to authenticate to Live Share. Before we can do that, you will need to establish a github account.\n\n\n\nLive share"
+  },
+  {
+    "objectID": "tech/vscode/liveshare/index.html#test-your-installation-of-live-share",
+    "href": "tech/vscode/liveshare/index.html#test-your-installation-of-live-share",
+    "title": "Live Share extension",
+    "section": "",
+    "text": "In the ribbon at the bottom of your VS Code window, you should see a “Live Share” label (red arrow in the illustration above). If you do, you have correctly installed the Live Share extension."
+  },
+  {
+    "objectID": "tech/index.html",
+    "href": "tech/index.html",
+    "title": "Technical requirements",
+    "section": "",
+    "text": "Users can participate in team editing in different roles, depending on their technical setup.\n\n\nConsultants can read manuscripts online and take part in the team’s video chats. Requirements: a device (computer, tablet, phone) with internet access and:\n\nWeb browser\n\n\n\n\nEditors can do everything consultants can do, plus they can directly edit the team’s XML documents and structured text files. Requirements: editors need\n\nWeb browser\nVisual Studio Code with LiveShare extension\nAccount on github\n\n\n\n\nSession hosts manage the team’s github repository, and run validation scripts to check the team’s editorial work. Requirements: session hosts need:\n\nWeb browser\nVisual Studio Code with LiveShare, Scholarly XML and Rainbow CSV extensions\nAccount on github\nGit\nJulia and Pluto notebooks\n\n\n\n\n\nFollow the links below to install and configure your software and to test that your software is correctly installed."
+  },
+  {
+    "objectID": "tech/index.html#summary",
+    "href": "tech/index.html#summary",
+    "title": "Technical requirements",
+    "section": "",
+    "text": "Users can participate in team editing in different roles, depending on their technical setup.\n\n\nConsultants can read manuscripts online and take part in the team’s video chats. Requirements: a device (computer, tablet, phone) with internet access and:\n\nWeb browser\n\n\n\n\nEditors can do everything consultants can do, plus they can directly edit the team’s XML documents and structured text files. Requirements: editors need\n\nWeb browser\nVisual Studio Code with LiveShare extension\nAccount on github\n\n\n\n\nSession hosts manage the team’s github repository, and run validation scripts to check the team’s editorial work. Requirements: session hosts need:\n\nWeb browser\nVisual Studio Code with LiveShare, Scholarly XML and Rainbow CSV extensions\nAccount on github\nGit\nJulia and Pluto notebooks"
+  },
+  {
+    "objectID": "tech/index.html#detailed-instructions",
+    "href": "tech/index.html#detailed-instructions",
+    "title": "Technical requirements",
+    "section": "",
+    "text": "Follow the links below to install and configure your software and to test that your software is correctly installed."
+  },
+  {
+    "objectID": "tech/pluto/index.html",
+    "href": "tech/pluto/index.html",
+    "title": "Julia and Pluto notebooks",
+    "section": "",
+    "text": "Julia is a modern programming language that is especially effective for machine learning, image processing and working with text in Unicode – all tasks that are releveant to the HMT project.\nPluto is an interactive notebook system, writting in Julia. We use Pluto notebooks for automated validation and computer-assisted verification of our editorial work.\n\n\n\n\n\n\ndownload and install the “current stable release” of Julia for your operating system.\n\n\n\n\n\nuse the Julia icon to start a new Julia session\nAt the julia&gt; prompt, type ]. The prompt will change to pkg&gt; to indicate you’re in “package” mode, where you can manage the packages in your installation of Julia.\nEnter add Pluto to add the Pluto package. This will take a long time! Don’t worry about it: you won’t have to repeat this.\nWhen job has finished and you see the pkg&gt; prompt again, hit delete or backspace to go back to the julia&gt; prompt.\nAt the julia&gt; prompt, enter using Pluto. The first time you do this, Julia will need to build the entire Pluto notebook system so this, too, will take a long time. Don’t worry about this, eiether: you won’t have to build Pluto from scratch again.\nAt the julia&gt; prompt, enter Pluto.run(). The first time you do this, Julia will need to build a few additional items, and this will not be fast. Don’t worry: it will be much faster when you use Pluto notebooks ever after. At the end of this process, Julia will open a new window in your default web browser connected to your Pluto notebook server.\nIn the Julia window where you are running the Pluto server, type control-C to stop the server, and enter exit() to quit Julia.\n\n\n\n\n\nYou know you’ve done your job right when you can repeat the process at will. Test your installation:\n\nOpen Julia\nAt the julia&gt; prompt, type using Pluto\nAt the julia&gt; prompt, type Pluto.run()\nFollow one of the links in the browser window that opens."
+  },
+  {
+    "objectID": "tech/pluto/index.html#what-it-does",
+    "href": "tech/pluto/index.html#what-it-does",
+    "title": "Julia and Pluto notebooks",
+    "section": "",
+    "text": "Julia is a modern programming language that is especially effective for machine learning, image processing and working with text in Unicode – all tasks that are releveant to the HMT project.\nPluto is an interactive notebook system, writting in Julia. We use Pluto notebooks for automated validation and computer-assisted verification of our editorial work."
+  },
+  {
+    "objectID": "tech/pluto/index.html#install-and-configure-julia-and-pluto",
+    "href": "tech/pluto/index.html#install-and-configure-julia-and-pluto",
+    "title": "Julia and Pluto notebooks",
+    "section": "",
+    "text": "download and install the “current stable release” of Julia for your operating system.\n\n\n\n\n\nuse the Julia icon to start a new Julia session\nAt the julia&gt; prompt, type ]. The prompt will change to pkg&gt; to indicate you’re in “package” mode, where you can manage the packages in your installation of Julia.\nEnter add Pluto to add the Pluto package. This will take a long time! Don’t worry about it: you won’t have to repeat this.\nWhen job has finished and you see the pkg&gt; prompt again, hit delete or backspace to go back to the julia&gt; prompt.\nAt the julia&gt; prompt, enter using Pluto. The first time you do this, Julia will need to build the entire Pluto notebook system so this, too, will take a long time. Don’t worry about this, eiether: you won’t have to build Pluto from scratch again.\nAt the julia&gt; prompt, enter Pluto.run(). The first time you do this, Julia will need to build a few additional items, and this will not be fast. Don’t worry: it will be much faster when you use Pluto notebooks ever after. At the end of this process, Julia will open a new window in your default web browser connected to your Pluto notebook server.\nIn the Julia window where you are running the Pluto server, type control-C to stop the server, and enter exit() to quit Julia."
+  },
+  {
+    "objectID": "tech/pluto/index.html#testing-your-installation",
+    "href": "tech/pluto/index.html#testing-your-installation",
+    "title": "Julia and Pluto notebooks",
+    "section": "",
+    "text": "You know you’ve done your job right when you can repeat the process at will. Test your installation:\n\nOpen Julia\nAt the julia&gt; prompt, type using Pluto\nAt the julia&gt; prompt, type Pluto.run()\nFollow one of the links in the browser window that opens."
+  },
+  {
+    "objectID": "workflow/index.html",
+    "href": "workflow/index.html",
+    "title": "Workflow",
+    "section": "",
+    "text": "In VS Code, session hosts clone their team’s repository. Note where you save it.\nThe host starts a Pluto notebook server, and opens your repository’s validating notebook.\nThe whole team edits (a very little bit).\nThe host validates. The team fixes their edits as necessary.\nIn VS Code, the host stages (adds), commits and pushes the team’s changes changes.\nRepeat 3-5 as often as you like.\nThe host quits VS code and deletes the clone of the repository you made in step 1.\n\n\n\n\nUse the links below to see detailed descriptions of each of the steps listed above."
+  },
+  {
+    "objectID": "workflow/index.html#overview",
+    "href": "workflow/index.html#overview",
+    "title": "Workflow",
+    "section": "",
+    "text": "In VS Code, session hosts clone their team’s repository. Note where you save it.\nThe host starts a Pluto notebook server, and opens your repository’s validating notebook.\nThe whole team edits (a very little bit).\nThe host validates. The team fixes their edits as necessary.\nIn VS Code, the host stages (adds), commits and pushes the team’s changes changes.\nRepeat 3-5 as often as you like.\nThe host quits VS code and deletes the clone of the repository you made in step 1."
+  },
+  {
+    "objectID": "workflow/index.html#step-by-step",
+    "href": "workflow/index.html#step-by-step",
+    "title": "Workflow",
+    "section": "",
+    "text": "Use the links below to see detailed descriptions of each of the steps listed above."
+  },
+  {
+    "objectID": "workflow/editing/index.html",
+    "href": "workflow/editing/index.html",
+    "title": "Editing",
+    "section": "",
+    "text": "after cloning the team’s repository, the host will share an editing session with other members of the team\nthe team will edit one or more tabular records indexing a passage of text to an image\nthe team wil edit the corresponding passage(s) of text in the XML edition"
+  },
+  {
+    "objectID": "workflow/editing/index.html#overview",
+    "href": "workflow/editing/index.html#overview",
+    "title": "Editing",
+    "section": "",
+    "text": "after cloning the team’s repository, the host will share an editing session with other members of the team\nthe team will edit one or more tabular records indexing a passage of text to an image\nthe team wil edit the corresponding passage(s) of text in the XML edition"
+  },
+  {
+    "objectID": "workflow/editing/sharesession/index.html",
+    "href": "workflow/editing/sharesession/index.html",
+    "title": "Sharing an editing session",
+    "section": "",
+    "text": "The host uses the Live Share button (in the ribbon at the bottom of the VS Code window) to start a Live Share session. \nAt the top of VS Code window, the command palette will prompt you to authenticate. Choose Sign in using GitHub account \nVS Code will open a web page where you can authenticate with your Github user name and password. Choose Continue when you see a screen like this. \nThe session host should send a Live Share invitation to the rest of the team."
+  },
+  {
+    "objectID": "workflow/editing/sharesession/index.html#host-shares-an-editing-session",
+    "href": "workflow/editing/sharesession/index.html#host-shares-an-editing-session",
+    "title": "Sharing an editing session",
+    "section": "",
+    "text": "The host uses the Live Share button (in the ribbon at the bottom of the VS Code window) to start a Live Share session. \nAt the top of VS Code window, the command palette will prompt you to authenticate. Choose Sign in using GitHub account \nVS Code will open a web page where you can authenticate with your Github user name and password. Choose Continue when you see a screen like this. \nThe session host should send a Live Share invitation to the rest of the team."
+  },
+  {
+    "objectID": "workflow/pluto/index.html",
+    "href": "workflow/pluto/index.html",
+    "title": "Opening your validating notebook",
+    "section": "",
+    "text": "It will take a couple of minutes for your Pluto notebook to build, so it’s important to start your notebook as soon as you’ve cloned your repository.\n\n\n\nOpen Julia.\nAt the julia&gt; prompt, enter using Pluto, then Pluto.run().\n\nThis will open a page in your default web browser that looks like this:\n\n\n\n\nWithin your team’s github repository, there is a directory named notebooks, that includes a file named midvalidator-VERSION.jl. You need to enter the path to that file in the box labelled Open from file:. If you have copied the path to your repository to your clipboard, paste that in to the box. Complete the path by adding notebooks/midvaliator-VERSION.jl.\nThe Pluto file browser supports tab-completion, so you can type a few letters of the file name and use the tab key to complete the name."
+  },
+  {
+    "objectID": "workflow/pluto/index.html#starting-the-pluto-server",
+    "href": "workflow/pluto/index.html#starting-the-pluto-server",
+    "title": "Opening your validating notebook",
+    "section": "",
+    "text": "Open Julia.\nAt the julia&gt; prompt, enter using Pluto, then Pluto.run().\n\nThis will open a page in your default web browser that looks like this:"
+  },
+  {
+    "objectID": "workflow/pluto/index.html#loading-the-validating-notebook",
+    "href": "workflow/pluto/index.html#loading-the-validating-notebook",
+    "title": "Opening your validating notebook",
+    "section": "",
+    "text": "Within your team’s github repository, there is a directory named notebooks, that includes a file named midvalidator-VERSION.jl. You need to enter the path to that file in the box labelled Open from file:. If you have copied the path to your repository to your clipboard, paste that in to the box. Complete the path by adding notebooks/midvaliator-VERSION.jl.\nThe Pluto file browser supports tab-completion, so you can type a few letters of the file name and use the tab key to complete the name."
+  },
+  {
+    "objectID": "workflow/validating/index.html",
+    "href": "workflow/validating/index.html",
+    "title": "Validating",
+    "section": "",
+    "text": "The session host is responsible for validating the team’s work. While loading and initially building the Pluto notebook is slow, when you update your data, your validation results update nearly instantly.\n\n\nThe validation looks at all material for a single page of your manuscript. In your notebook, find the pop-up menu labeled “Choose a surface to verify”. It shows you the URNs for every page in this repository with edited material. In the example illustrated here, the repository has material for pages 41r and 41v of the Venetus B manuscript, and the user is about to select to validate 41r.\n\nWhen you select a page, the notebook immediately collects and evaluates your tabular indexing and XML editions.\n\n\nThe basic MID validator notebook will always include sections validating and verifying your DSE indexing of text to image, the correspondences between your text editions and your indexing, and the orthography of your XML editions.\nIn addition, newer forms of HMT-specific validation may also be added. See separate documentation for the most up-to-date information on your validating notebook.\n\n\n\n\nWhen some section of your work on a page is completely valid, and you have edited further material, you can easily revalidate a page.\nJust above the “Choose a surface to label” heading, you’ll see button labelled Load/reload data. This will reread all the data in your repository, and will set the selection of surface to validate to none. Choose a new page to validate, or choose the same page again to revalidate it with new data (whether corrections or additional content.)\n\n\n\nKeep your indexing and editing in sync. It will be much easier to track down and fix any problems this way.\nValidate frequently. It’s easy to reload data and instantly see new results in your validating notebook."
+  },
+  {
+    "objectID": "workflow/validating/index.html#validating-a-page",
+    "href": "workflow/validating/index.html#validating-a-page",
+    "title": "Validating",
+    "section": "",
+    "text": "The validation looks at all material for a single page of your manuscript. In your notebook, find the pop-up menu labeled “Choose a surface to verify”. It shows you the URNs for every page in this repository with edited material. In the example illustrated here, the repository has material for pages 41r and 41v of the Venetus B manuscript, and the user is about to select to validate 41r.\n\nWhen you select a page, the notebook immediately collects and evaluates your tabular indexing and XML editions.\n\n\nThe basic MID validator notebook will always include sections validating and verifying your DSE indexing of text to image, the correspondences between your text editions and your indexing, and the orthography of your XML editions.\nIn addition, newer forms of HMT-specific validation may also be added. See separate documentation for the most up-to-date information on your validating notebook."
+  },
+  {
+    "objectID": "workflow/validating/index.html#reloading-your-data",
+    "href": "workflow/validating/index.html#reloading-your-data",
+    "title": "Validating",
+    "section": "",
+    "text": "When some section of your work on a page is completely valid, and you have edited further material, you can easily revalidate a page.\nJust above the “Choose a surface to label” heading, you’ll see button labelled Load/reload data. This will reread all the data in your repository, and will set the selection of surface to validate to none. Choose a new page to validate, or choose the same page again to revalidate it with new data (whether corrections or additional content.)\n\n\n\nKeep your indexing and editing in sync. It will be much easier to track down and fix any problems this way.\nValidate frequently. It’s easy to reload data and instantly see new results in your validating notebook."
+  },
+  {
+    "objectID": "references/erbse-key/index.html",
+    "href": "references/erbse-key/index.html",
+    "title": "Key to typography in Erbse",
+    "section": "",
+    "text": "Key to understanding the typography in Erbse, Scholia Vetera in Iliadem\n\nparenthesized references are to the Iliad passage being commented on.\nnumber highlighted like this (possibly followed by letters and more numbers, e.g., “2 b 2”) gives Erbse’s identifier for that scholion\nitalicized abbreviations in margins, separated by vertical bar (pipe), give Erbse’s attributions. Corresponding vertical bars in the text break up the text into the sections he attributes to each source. (NB: we can ignore all of this.)\nhighlighted sigla following a passage of text indicate which MS or group of MSS the content occurs in (or should occur in, in Erbse’s judgment), e.g., ἐν δὲ τῇ κατὰ Ἀριστοφάνη εἰ δ’ αὕτως διὰ τοῦ τ. A\ninitial text set off by a colon: lemma for entry\nangle brackets: Erbse’s restorations, not in MS\nwithin the text, parenthesized notes gives references to sources of quoted passages. Iliad passages are cited as books Α-Ω and Odyssey passages as books α-ω."
+  },
+  {
+    "objectID": "references/index.html",
+    "href": "references/index.html",
+    "title": "References for editors",
+    "section": "",
+    "text": "Be sure you can distinguish among URNs for text passages, manuscript pages, and images.\n\nIliad text\n\nVenetus B: urn:cts:greekLit:tlg0012.tlg001.msB:\n\nscholia text\n\nVenetus B: urn:cts:greekLit:tlg5026.msB.hmt:\n\nmanuscript pages\n\nVenetus B: urn:cite2:hmt:msB.v1:\n\n\n\nRequest URNs for new personal names, place names, etc using forms on the hmt-authlists repository\n\n\n\n\n\n\n\nalphabetic c haracters: alphabetic α-ω in upper or lower case. They may be combined with accents and/or breathings in the Unicode Greek range.\n\npunctuation:\n\nperiod = .\ncomma = ,\ninterrogation mark = ;\nhigh stop = :\nthe “second” or “doubled” grave accent (a punctuation mark occasionally included in Venetus B and Upsilon 1.1 to mark some kind of clausal or phrasal unit) = ⸌ (Unicode U+2e0c)\n“end-of-scholion/unit” marker: ⁑ (Unicode U+2015)\n“cross” marking change of unit: ‡ (Unicode U+2021)\n\nquantity:\n\nmacron = _ (underscore)\nbreve = ^\n\n“floating” characters: our manuscripts sometimes create combinations of accents, breathings and other marks that we do not encounter in modern typeset Greek, and that cannot be encoded with Unicode characters. In those cases where you may need to add an additional diacritic character, use the following encodings:\n-   \"floating\" diaeresis =  `+`\n\n\n\n\nOur XML markup falls in 4 tiers:\n\ntranscription level (or, editorial status): unclear, gaps, etc\ntokenization level: words, abbreviations, superlinear addtions, deletions, corrections, scribal multiforms, character strings\neditorial disambiguation level: named entities\ndiscourse disambiguation: quotations and citable references\n\nAt each level, the following TEI elements are allowed:\nTranscription level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nunclear\nThere are traces of a letter or letters, but not enough to be certain how to read them.\n&lt;unclear&gt;καὶ&lt;/unclear&gt;\nSome traces visible, you think the reading is καὶ\n\n\ngap\nLetters are missing or completely illegible due to damage\n&lt;gap/&gt;\nNote that gap is an empty element with no content,\n\n\ndel\nText deleted by scribe (e.g., with overdots)\nκαὶ &lt;del&gt;καὶ&lt;/del&gt;\nThe scribe deleted the second καὶ\n\n\nadd\nText added by script (eg, above line)\n&lt;add&gt;et&lt;/add&gt;\nκαὶ was not part of the original text but was added by the scribe\n\n\n\nTokenization level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nnum\nOne or more numeric characters.\n&lt;num value=\"2\"&gt;β&lt;/num&gt;\nPut the numeric value in the value attribute. Note that you should not tag number words like δύο!\n\n\nw\nWrap any word that is broken up by markup.\n&lt;w&gt;γέρ&lt;unclear&gt;ον&lt;/unclear&gt;τας&lt;/w&gt;\nThe letters ον are unclear, but we want our parser to recognize γέροντας as a single word.\n\n\nchoice containing abbr and expan\nText includes an abbreviation; you are including an expansion for it\n&lt;choice&gt;&lt;abbr&gt;μηρ&lt;/abbr&gt;&lt;expan&gt;μήτηρ&lt;/expan&gt;&lt;/choice&gt;\nThe scribe writes μηρ (perhaps including a distinct mark signaling an abbreviation); you interpret it to mean μήτηρ\n\n\nchoice containing sic and corr\nScribe deletes original reading, inserts a correction\n&lt;choice&gt;&lt;sic&gt;ὑπθετο&lt;/sic&gt;&lt;corr&gt;ὑπέθετο&lt;/corr&gt;&lt;/choice&gt;\nScribe orginally wrote ὑπθετο but changed the text to ὑπέθετο\n\n\nchoice containing orig and reg\nScribe offers an alternate second reading without deleting the original reading.\n&lt;choice&gt;&lt;orig&gt;σοι&lt;/orig&gt;&lt;reg&gt;τοί&lt;/reg&gt;&lt;/choice&gt;\nScribe wrote σοι in the main text, then added τοί as an alternative above it, but did not delete σοι.\n\n\n\nEditorial disambiguation level\nNamed entities with @n attribute with URN value:\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\npersName\nProper name of a person\n&lt;persName n=\"urn:cite2:hmt:persname.v1:pers1\"&gt;Ἀχιλλεύς&lt;/persName&gt;\nInclude a URN value in the n attribute\n\n\nplaceName\nProper name of a place (real or imaginary)\n&lt;placeName n=\"urn:cite2:hmt:place.v1:place6\"&gt;΅Ιλιον&lt;/placeName&gt;\nInclude a URN value in the n attribute\n\n\nrs, type = ethnic\nName of an ethnic group\n&lt;rs  @type=\"ethnic\" n=\"urn:cite2:hmt:place.v1:place96\"&gt;Ἀχαιῶν&lt;/rs&gt;\nInclude a URN value in the n attribrute\n\n\n\nDiscourse level\n\nq alone:\n\nquotation, work not extant\nquoted example of language. Test: you would not translate this when reading the text, e.g. explaining the declension of a noun by using another common Greek word as an example\n\ncit containing q and ref: quotation of extant work\ntitle with either CTS URN (extant work) or CITE2URN\nrs with type=\"waw\" quoted expression not parseable as a Greek word, e.g. “the letter σ”\n\n\n\n\nManuscripts like the Venetus B mark the presence of notes with numeric markers like modern footnotes. We record the occurrence of each mumeric marker in the Iliad text in a delimited-text table with five columns. You’ll find an example in the scholionmarkers.cex file of your repository’s collections directory. The five columns are:\n\n\nYou need to assign each scholion marker an identifier in the collection urn:cite2:hmt:vbmarkers.v1:. Use the convention PAGE_SCHOLION. For example, the fifth scholion on folio 51 recto will be urn:cite2:hmt:vbmarkers.v1:51r_5.\n\n\n\nIn the Venetus B, the markers are numeric values. Wrap your reading in a num element with a value attribute giving its numeric value. Example: &lt;num value=\"19\"&gt;ιθ&lt;/num&gt;\n\n\n\nUse the Image Citation Tool to identify where on the image you read the marker.\n\n\n\nGive the URN for the scholion this marker corresponds to. Example: this URN refers to the fifth scholion on page 51r of the Venetus B manuscript: urn:cts:greekLit:tlg5026.msB.hmt:4.51r_5\n\n\n\nThe final column should give the URN for the Iliad line the marker is attached to. Include at the end of this URN a subreference: an @ sign followed by the text of the word the scholion is above. Marker urn:cite2:hmt:vbmarkers.v1:51r_5, for example, is above the first word of Iliad 4.1, οἱ, so the URN will be urn:cts:greekLit:tlg0012.tlg001.msB:4.1@οἱ\n\n\n\n\nHyphens (the ὑφ’ ἕν) are used to indicate that the marked text is taken together (e.g., as a single word). We record the presence of hyphens in delimtited-text files.\n\nInstructions TBA."
+  },
+  {
+    "objectID": "references/index.html#examples-of-urns",
+    "href": "references/index.html#examples-of-urns",
+    "title": "References for editors",
+    "section": "",
+    "text": "Be sure you can distinguish among URNs for text passages, manuscript pages, and images.\n\nIliad text\n\nVenetus B: urn:cts:greekLit:tlg0012.tlg001.msB:\n\nscholia text\n\nVenetus B: urn:cts:greekLit:tlg5026.msB.hmt:\n\nmanuscript pages\n\nVenetus B: urn:cite2:hmt:msB.v1:\n\n\n\nRequest URNs for new personal names, place names, etc using forms on the hmt-authlists repository"
+  },
+  {
+    "objectID": "references/index.html#xml-usage",
+    "href": "references/index.html#xml-usage",
+    "title": "References for editors",
+    "section": "",
+    "text": "alphabetic c haracters: alphabetic α-ω in upper or lower case. They may be combined with accents and/or breathings in the Unicode Greek range.\n\npunctuation:\n\nperiod = .\ncomma = ,\ninterrogation mark = ;\nhigh stop = :\nthe “second” or “doubled” grave accent (a punctuation mark occasionally included in Venetus B and Upsilon 1.1 to mark some kind of clausal or phrasal unit) = ⸌ (Unicode U+2e0c)\n“end-of-scholion/unit” marker: ⁑ (Unicode U+2015)\n“cross” marking change of unit: ‡ (Unicode U+2021)\n\nquantity:\n\nmacron = _ (underscore)\nbreve = ^\n\n“floating” characters: our manuscripts sometimes create combinations of accents, breathings and other marks that we do not encounter in modern typeset Greek, and that cannot be encoded with Unicode characters. In those cases where you may need to add an additional diacritic character, use the following encodings:\n-   \"floating\" diaeresis =  `+`\n\n\n\n\nOur XML markup falls in 4 tiers:\n\ntranscription level (or, editorial status): unclear, gaps, etc\ntokenization level: words, abbreviations, superlinear addtions, deletions, corrections, scribal multiforms, character strings\neditorial disambiguation level: named entities\ndiscourse disambiguation: quotations and citable references\n\nAt each level, the following TEI elements are allowed:\nTranscription level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nunclear\nThere are traces of a letter or letters, but not enough to be certain how to read them.\n&lt;unclear&gt;καὶ&lt;/unclear&gt;\nSome traces visible, you think the reading is καὶ\n\n\ngap\nLetters are missing or completely illegible due to damage\n&lt;gap/&gt;\nNote that gap is an empty element with no content,\n\n\ndel\nText deleted by scribe (e.g., with overdots)\nκαὶ &lt;del&gt;καὶ&lt;/del&gt;\nThe scribe deleted the second καὶ\n\n\nadd\nText added by script (eg, above line)\n&lt;add&gt;et&lt;/add&gt;\nκαὶ was not part of the original text but was added by the scribe\n\n\n\nTokenization level\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\nnum\nOne or more numeric characters.\n&lt;num value=\"2\"&gt;β&lt;/num&gt;\nPut the numeric value in the value attribute. Note that you should not tag number words like δύο!\n\n\nw\nWrap any word that is broken up by markup.\n&lt;w&gt;γέρ&lt;unclear&gt;ον&lt;/unclear&gt;τας&lt;/w&gt;\nThe letters ον are unclear, but we want our parser to recognize γέροντας as a single word.\n\n\nchoice containing abbr and expan\nText includes an abbreviation; you are including an expansion for it\n&lt;choice&gt;&lt;abbr&gt;μηρ&lt;/abbr&gt;&lt;expan&gt;μήτηρ&lt;/expan&gt;&lt;/choice&gt;\nThe scribe writes μηρ (perhaps including a distinct mark signaling an abbreviation); you interpret it to mean μήτηρ\n\n\nchoice containing sic and corr\nScribe deletes original reading, inserts a correction\n&lt;choice&gt;&lt;sic&gt;ὑπθετο&lt;/sic&gt;&lt;corr&gt;ὑπέθετο&lt;/corr&gt;&lt;/choice&gt;\nScribe orginally wrote ὑπθετο but changed the text to ὑπέθετο\n\n\nchoice containing orig and reg\nScribe offers an alternate second reading without deleting the original reading.\n&lt;choice&gt;&lt;orig&gt;σοι&lt;/orig&gt;&lt;reg&gt;τοί&lt;/reg&gt;&lt;/choice&gt;\nScribe wrote σοι in the main text, then added τοί as an alternative above it, but did not delete σοι.\n\n\n\nEditorial disambiguation level\nNamed entities with @n attribute with URN value:\n\n\n\n\n\n\n\n\n\nElement\nMeaning\nExample\nComments\n\n\n\n\npersName\nProper name of a person\n&lt;persName n=\"urn:cite2:hmt:persname.v1:pers1\"&gt;Ἀχιλλεύς&lt;/persName&gt;\nInclude a URN value in the n attribute\n\n\nplaceName\nProper name of a place (real or imaginary)\n&lt;placeName n=\"urn:cite2:hmt:place.v1:place6\"&gt;΅Ιλιον&lt;/placeName&gt;\nInclude a URN value in the n attribute\n\n\nrs, type = ethnic\nName of an ethnic group\n&lt;rs  @type=\"ethnic\" n=\"urn:cite2:hmt:place.v1:place96\"&gt;Ἀχαιῶν&lt;/rs&gt;\nInclude a URN value in the n attribrute\n\n\n\nDiscourse level\n\nq alone:\n\nquotation, work not extant\nquoted example of language. Test: you would not translate this when reading the text, e.g. explaining the declension of a noun by using another common Greek word as an example\n\ncit containing q and ref: quotation of extant work\ntitle with either CTS URN (extant work) or CITE2URN\nrs with type=\"waw\" quoted expression not parseable as a Greek word, e.g. “the letter σ”\n\n\n\n\nManuscripts like the Venetus B mark the presence of notes with numeric markers like modern footnotes. We record the occurrence of each mumeric marker in the Iliad text in a delimited-text table with five columns. You’ll find an example in the scholionmarkers.cex file of your repository’s collections directory. The five columns are:\n\n\nYou need to assign each scholion marker an identifier in the collection urn:cite2:hmt:vbmarkers.v1:. Use the convention PAGE_SCHOLION. For example, the fifth scholion on folio 51 recto will be urn:cite2:hmt:vbmarkers.v1:51r_5.\n\n\n\nIn the Venetus B, the markers are numeric values. Wrap your reading in a num element with a value attribute giving its numeric value. Example: &lt;num value=\"19\"&gt;ιθ&lt;/num&gt;\n\n\n\nUse the Image Citation Tool to identify where on the image you read the marker.\n\n\n\nGive the URN for the scholion this marker corresponds to. Example: this URN refers to the fifth scholion on page 51r of the Venetus B manuscript: urn:cts:greekLit:tlg5026.msB.hmt:4.51r_5\n\n\n\nThe final column should give the URN for the Iliad line the marker is attached to. Include at the end of this URN a subreference: an @ sign followed by the text of the word the scholion is above. Marker urn:cite2:hmt:vbmarkers.v1:51r_5, for example, is above the first word of Iliad 4.1, οἱ, so the URN will be urn:cts:greekLit:tlg0012.tlg001.msB:4.1@οἱ\n\n\n\n\nHyphens (the ὑφ’ ἕν) are used to indicate that the marked text is taken together (e.g., as a single word). We record the presence of hyphens in delimtited-text files.\n\nInstructions TBA."
+  },
+  {
+    "objectID": "workflow/committing/index.html",
+    "href": "workflow/committing/index.html",
+    "title": "Committing your work",
+    "section": "",
+    "text": "The session host is responsible for keeping the team’s work up to date on github. You should push your work to github whenever you sucessfully validate a section of work.\nThe three steps to push your work to github are:\n\nstage (or add) files to the list to commit\ncommit the files (with a good descriptive message)\npush the files to github\n\nThis is very easy to do in VS Code.\n\n\nFirst, select the “Source control” icon from the vertical column of icons on the left side of VS Code. It looks like a kind of network graph, and has a blue circle showing the number of files modified in your repository. In this illustration there are two modified files. They are individually listed under the head “Changes”, and include a file with a name beginning msb-iliad... and the validating notebook, with a name beginning midvalidator-0.10.1....\n\nYou should not add the validating notebook: only your editing work. You stage or add it by clicking the plus sign next to the file’s name (highlighted here in light gray).\n\n\nAs you work with your validating notebook, it will show up as modified. You should not push those modifications to github.\nIf you think about that, you should see why in the course of your HMT editing session, when you have pushed all of your work up to github, you will want to have the source control icon in VS Code show 1 modified file: your notebook.\n\n\n\n\nWhen you have staged a file, it moves out of the list of “Changes” and onto the list of “Staged Changes”. Type a message in the message box (here, “Fixed typo.”), and click the checkmark at the top of of the panel (here highlighted in light gray).\n\n\n\n\nYour file no longer appears in the list of “Staged Changes”: it’s now been committed. To push your commits to github, use the ellipsis menu just to the right of the checkmark you used to commit the files, and select “Push”.\n\nYou’re done!"
+  },
+  {
+    "objectID": "workflow/committing/index.html#stage-add-files-to-commit",
+    "href": "workflow/committing/index.html#stage-add-files-to-commit",
+    "title": "Committing your work",
+    "section": "",
+    "text": "First, select the “Source control” icon from the vertical column of icons on the left side of VS Code. It looks like a kind of network graph, and has a blue circle showing the number of files modified in your repository. In this illustration there are two modified files. They are individually listed under the head “Changes”, and include a file with a name beginning msb-iliad... and the validating notebook, with a name beginning midvalidator-0.10.1....\n\nYou should not add the validating notebook: only your editing work. You stage or add it by clicking the plus sign next to the file’s name (highlighted here in light gray).\n\n\nAs you work with your validating notebook, it will show up as modified. You should not push those modifications to github.\nIf you think about that, you should see why in the course of your HMT editing session, when you have pushed all of your work up to github, you will want to have the source control icon in VS Code show 1 modified file: your notebook."
+  },
+  {
+    "objectID": "workflow/committing/index.html#commit",
+    "href": "workflow/committing/index.html#commit",
+    "title": "Committing your work",
+    "section": "",
+    "text": "When you have staged a file, it moves out of the list of “Changes” and onto the list of “Staged Changes”. Type a message in the message box (here, “Fixed typo.”), and click the checkmark at the top of of the panel (here highlighted in light gray)."
+  },
+  {
+    "objectID": "workflow/committing/index.html#push",
+    "href": "workflow/committing/index.html#push",
+    "title": "Committing your work",
+    "section": "",
+    "text": "Your file no longer appears in the list of “Staged Changes”: it’s now been committed. To push your commits to github, use the ellipsis menu just to the right of the checkmark you used to commit the files, and select “Push”.\n\nYou’re done!"
+  },
+  {
+    "objectID": "workflow/cleanup/index.html",
+    "href": "workflow/cleanup/index.html",
+    "title": "Cleaning up",
+    "section": "",
+    "text": "Cleaning up\nAt the end of an editing session, the session host should remove all working files. We want to ensure that we start every editing session with a fresh, up-to-date clone of your team’s repository.\n\nVerify that you have only one modified file not committed to github, and verify that that file is your validating notebook. (See notes on committing your work if that’s not clear.)\nQuit VS Code. This will guaran\nFind the clone of your repository on your computer. If you can’t remember where you saved it, your validating notebook can help you: it has a heading that looks like this example, telling you where you cloned the repository. \nTrahs the clone of your repository."
+  },
+  {
+    "objectID": "workflow/editing/xml/index.html",
+    "href": "workflow/editing/xml/index.html",
+    "title": "Editing a passage of text",
+    "section": "",
+    "text": "We record a diplomatic edition, that transcribes exactlly what we read on a page of a manuscript, with editorial markup distinguishing unclear readings and gaps in the text. We add editorial content to clarify content such as identification of personal names and expansion of abbreviations.\n\n\n\nYou keep your text editions in the aptly named editions directory. The names of the files must match the file name cataloged in config/citation.cex.\nYou record your editions in XML complying with the guidelines of the Text Encoding Initiative (TEI). VS Code’s Scholarly XML plugin will check that your markup follows TEI guidelines, and will display the status of your work in the ribbon at the bottom of your VS Code window with a message that looks like one of these two:\n \nThe HMT project uses only a small subset of the TEI guidelines. In the summer of 2021, we plan to add further checks to a Pluto notebook validating that your XML complies not only with the broad TEI guidelines, but also the specific HMT guidelines. You can find a complete summary of XML markup allowed in the HMT project in the technical reference part of this web site."
+  },
+  {
+    "objectID": "workflow/editing/xml/index.html#what-you-record",
+    "href": "workflow/editing/xml/index.html#what-you-record",
+    "title": "Editing a passage of text",
+    "section": "",
+    "text": "We record a diplomatic edition, that transcribes exactlly what we read on a page of a manuscript, with editorial markup distinguishing unclear readings and gaps in the text. We add editorial content to clarify content such as identification of personal names and expansion of abbreviations."
+  },
+  {
+    "objectID": "workflow/editing/xml/index.html#how-to-record-it",
+    "href": "workflow/editing/xml/index.html#how-to-record-it",
+    "title": "Editing a passage of text",
+    "section": "",
+    "text": "You keep your text editions in the aptly named editions directory. The names of the files must match the file name cataloged in config/citation.cex.\nYou record your editions in XML complying with the guidelines of the Text Encoding Initiative (TEI). VS Code’s Scholarly XML plugin will check that your markup follows TEI guidelines, and will display the status of your work in the ribbon at the bottom of your VS Code window with a message that looks like one of these two:\n \nThe HMT project uses only a small subset of the TEI guidelines. In the summer of 2021, we plan to add further checks to a Pluto notebook validating that your XML complies not only with the broad TEI guidelines, but also the specific HMT guidelines. You can find a complete summary of XML markup allowed in the HMT project in the technical reference part of this web site."
+  },
+  {
+    "objectID": "workflow/editing/dse/index.html",
+    "href": "workflow/editing/dse/index.html",
+    "title": "Indexing a passage of text",
+    "section": "",
+    "text": "Every citable passage of text that you edit is indexed to:\n\na region of a citable image\na reference for the page of the manuscript\n\nThe citable text passage is identified by a CTS URN. The region of the image and the manuscript page are each identified by CITE2 URNs.\n\n\n\nYou keep your indexes in simple text files in the dse directory of your repository. (dse stands for “digital scholarly edition”.) You may name the files anything you like, but include the file extensions .cex.\nEach line in the file is a single index entry that associates a trio of URNs. URNs are separated by the pipe character |. The illustration below shows the first two lines of a DSE file: a header line, and one row of data. (Unlike the illustration below, if you have configured Rainbow CSV to recognize cex files, the columns will be visually distinguished by colors.)\npassage|imageroi|surface\nurn:cts:greekLit:tlg0012.tlg001.e3:3.title|urn:cite2:hmt:e3bifolio.v1:E3_39v_40r@0.5346,0.2677,0.1974,0.04296|urn:cite2:hmt:e3bifolio.v1:E3_39v_40r\nThe text passage and the surface (page) are URNs your team should know before you start work on a page. You create the image URN using the Homer Multitext project’s image citation tool.\n\n\n\nSome teams like to have one member set up a (short) series of records with text and page URNs, leaving the image URN blank, while a second member uses the image citation tool to copy image URNs and paste them into the middle column of the CEX file.\nKeep your editing and indexing in sync. Don’t index all the Iliad lines and scholia on a page without editing anything, or edit text without indexing the passages you’re reading."
+  },
+  {
+    "objectID": "workflow/editing/dse/index.html#what-you-record",
+    "href": "workflow/editing/dse/index.html#what-you-record",
+    "title": "Indexing a passage of text",
+    "section": "",
+    "text": "Every citable passage of text that you edit is indexed to:\n\na region of a citable image\na reference for the page of the manuscript\n\nThe citable text passage is identified by a CTS URN. The region of the image and the manuscript page are each identified by CITE2 URNs."
+  },
+  {
+    "objectID": "workflow/editing/dse/index.html#how-to-record-it",
+    "href": "workflow/editing/dse/index.html#how-to-record-it",
+    "title": "Indexing a passage of text",
+    "section": "",
+    "text": "You keep your indexes in simple text files in the dse directory of your repository. (dse stands for “digital scholarly edition”.) You may name the files anything you like, but include the file extensions .cex.\nEach line in the file is a single index entry that associates a trio of URNs. URNs are separated by the pipe character |. The illustration below shows the first two lines of a DSE file: a header line, and one row of data. (Unlike the illustration below, if you have configured Rainbow CSV to recognize cex files, the columns will be visually distinguished by colors.)\npassage|imageroi|surface\nurn:cts:greekLit:tlg0012.tlg001.e3:3.title|urn:cite2:hmt:e3bifolio.v1:E3_39v_40r@0.5346,0.2677,0.1974,0.04296|urn:cite2:hmt:e3bifolio.v1:E3_39v_40r\nThe text passage and the surface (page) are URNs your team should know before you start work on a page. You create the image URN using the Homer Multitext project’s image citation tool.\n\n\n\nSome teams like to have one member set up a (short) series of records with text and page URNs, leaving the image URN blank, while a second member uses the image citation tool to copy image URNs and paste them into the middle column of the CEX file.\nKeep your editing and indexing in sync. Don’t index all the Iliad lines and scholia on a page without editing anything, or edit text without indexing the passages you’re reading."
+  },
+  {
+    "objectID": "workflow/cloning/index.html",
+    "href": "workflow/cloning/index.html",
+    "title": "Cloning your repository",
+    "section": "",
+    "text": "Copy the URL for your repository to your clipboard.\nIn VS Code, from the View menu, choose Command Palette (or use the shortcut command-shift-P). Begin typing Git: Clone and enter. When you’re prompted with a message like this, paste in the repository’s URL. \nIn the following dialog box, select someplace convenient to clone the repository - perhaps your Desktop. Don’t worry about cluttering your Desktop: we’ll throw the clone away at the end of the work session.\nYou’ll have to confirm that you really want to do this: choose Open (not Open in New Window). \n\n\n\nYou’ll need to be able to open your repository’s validating notebook from a web browser, so note where you saved the clone.\n\n\nIf you’re not sure where in your file system you saved the clone, open a terminal in VS Code. (Terminal menu, New Terminal.)\nIf you’re using Windows Power Shell, you’ll probably see a prompt that lists the path to the repository. If you’re using bash or another shell in OS X, type pwd at the prompt.\nYou can copy the full path to your clipboard before before you open your Pluto notebook."
+  },
+  {
+    "objectID": "workflow/cloning/index.html#note-where-you-cloned-the-repository",
+    "href": "workflow/cloning/index.html#note-where-you-cloned-the-repository",
+    "title": "Cloning your repository",
+    "section": "",
+    "text": "You’ll need to be able to open your repository’s validating notebook from a web browser, so note where you saved the clone.\n\n\nIf you’re not sure where in your file system you saved the clone, open a terminal in VS Code. (Terminal menu, New Terminal.)\nIf you’re using Windows Power Shell, you’ll probably see a prompt that lists the path to the repository. If you’re using bash or another shell in OS X, type pwd at the prompt.\nYou can copy the full path to your clipboard before before you open your Pluto notebook."
+  },
+  {
+    "objectID": "tech/github/index.html",
+    "href": "tech/github/index.html",
+    "title": "Account on github",
+    "section": "",
+    "text": "We use github to share our editing work. When we edit shared documents with Visual Studio Code, we also use our github accounts to authenticate our permissions in shared editing sessions.\n\n\n\n\ncreate a free account on https://github.com\n\n\n\n\nVerify that you know your user name and password by restarting your browser, and logging in to github.\n\n\nThe first time you take part in a collaborative editing session using VS Code with the Live Share extension, you will need to know your github name, and password\nIf you already have a github account, but have forgotten your password, reset your password before our first group meeting.\nYou will also need to know the email you used to register with github when you configure git for your personal machine"
+  },
+  {
+    "objectID": "tech/github/index.html#what-it-does",
+    "href": "tech/github/index.html#what-it-does",
+    "title": "Account on github",
+    "section": "",
+    "text": "We use github to share our editing work. When we edit shared documents with Visual Studio Code, we also use our github accounts to authenticate our permissions in shared editing sessions."
+  },
+  {
+    "objectID": "tech/github/index.html#create-a-github-account",
+    "href": "tech/github/index.html#create-a-github-account",
+    "title": "Account on github",
+    "section": "",
+    "text": "create a free account on https://github.com"
+  },
+  {
+    "objectID": "tech/github/index.html#testing-your-account",
+    "href": "tech/github/index.html#testing-your-account",
+    "title": "Account on github",
+    "section": "",
+    "text": "Verify that you know your user name and password by restarting your browser, and logging in to github.\n\n\nThe first time you take part in a collaborative editing session using VS Code with the Live Share extension, you will need to know your github name, and password\nIf you already have a github account, but have forgotten your password, reset your password before our first group meeting.\nYou will also need to know the email you used to register with github when you configure git for your personal machine"
+  },
+  {
+    "objectID": "tech/vscode/rainbowcsv/index.html",
+    "href": "tech/vscode/rainbowcsv/index.html",
+    "title": "Rainbow CSV extension",
+    "section": "",
+    "text": "We record tables of information in simple structured text files. The Rainbow CSV extension in VS Code visually highlights rows and columns, and supports treating the text files as a database you can query.\n\n\n\n\nFrom the extension mode in VS Code (“puzzle pieces” icon), install the Rainbow CSV extension\n\n\n\n\nIn VS Code, open the Preferences/Settings menu (under Code on OS X, or File on Windows). (You can also do this by typing command+,.) Open the Text Editor list, and select Files. Under Files, look for the configuration settings labelled Associations.\n\n\n\ncex config\n\n\nClick the Add item button, and fill in the form (as illustrated above) with key **/*.cex and value csv (pipe). (Be careful to use all lower case and include the parentheses.) Click OK to save this configuration.\n\n\n\nIn VS Code, create a new file, and paste in the following contents. This catalogs information about the Iliad text in the Venetus B manuscript. In this plain-text format, columns are separated by the pipe character |.\nurn|citationScheme|groupName|workTitle|versionLabel|exemplarLabel|online|language\nurn:cts:greekLit:tlg0012.tlg001.msB:|book, line|Homeric poetry|Iliad|Venetus B manuscript||true|grc\nSave the file as catalog.cex. Corresponding columns should be displayed in the same color in each row, like this:\n\n\n\ncex\n\n\n\n\nYour colors may differ from the illustration: you can configure many aspects of the Rainbow CSV plugin. Find Rainbow CSV in VS Code’s extensions mode, and use the gear icon (lower right of the VS Code tab) to explore the options.\n\n\n\nconf rainbow"
+  },
+  {
+    "objectID": "tech/vscode/rainbowcsv/index.html#what-it-does",
+    "href": "tech/vscode/rainbowcsv/index.html#what-it-does",
+    "title": "Rainbow CSV extension",
+    "section": "",
+    "text": "We record tables of information in simple structured text files. The Rainbow CSV extension in VS Code visually highlights rows and columns, and supports treating the text files as a database you can query."
+  },
+  {
+    "objectID": "tech/vscode/rainbowcsv/index.html#install",
+    "href": "tech/vscode/rainbowcsv/index.html#install",
+    "title": "Rainbow CSV extension",
+    "section": "",
+    "text": "From the extension mode in VS Code (“puzzle pieces” icon), install the Rainbow CSV extension"
+  },
+  {
+    "objectID": "tech/vscode/rainbowcsv/index.html#configure",
+    "href": "tech/vscode/rainbowcsv/index.html#configure",
+    "title": "Rainbow CSV extension",
+    "section": "",
+    "text": "In VS Code, open the Preferences/Settings menu (under Code on OS X, or File on Windows). (You can also do this by typing command+,.) Open the Text Editor list, and select Files. Under Files, look for the configuration settings labelled Associations.\n\n\n\ncex config\n\n\nClick the Add item button, and fill in the form (as illustrated above) with key **/*.cex and value csv (pipe). (Be careful to use all lower case and include the parentheses.) Click OK to save this configuration."
+  },
+  {
+    "objectID": "tech/vscode/rainbowcsv/index.html#test-your-installation-of-rainbow-csv",
+    "href": "tech/vscode/rainbowcsv/index.html#test-your-installation-of-rainbow-csv",
+    "title": "Rainbow CSV extension",
+    "section": "",
+    "text": "In VS Code, create a new file, and paste in the following contents. This catalogs information about the Iliad text in the Venetus B manuscript. In this plain-text format, columns are separated by the pipe character |.\nurn|citationScheme|groupName|workTitle|versionLabel|exemplarLabel|online|language\nurn:cts:greekLit:tlg0012.tlg001.msB:|book, line|Homeric poetry|Iliad|Venetus B manuscript||true|grc\nSave the file as catalog.cex. Corresponding columns should be displayed in the same color in each row, like this:\n\n\n\ncex\n\n\n\n\nYour colors may differ from the illustration: you can configure many aspects of the Rainbow CSV plugin. Find Rainbow CSV in VS Code’s extensions mode, and use the gear icon (lower right of the VS Code tab) to explore the options.\n\n\n\nconf rainbow"
+  },
+  {
+    "objectID": "tech/vscode/other/index.html",
+    "href": "tech/vscode/other/index.html",
+    "title": "More extensions for editing with VS Code",
+    "section": "",
+    "text": "In our meetings this summer, you’ll see slide shows running in VS Code. If you want to write markdown content and run a slide show from it, explore the vscode-reveal extension or the marp-vscode extension.\n\n\n\nYou can run the same code we use in our validating notebooks in VS Code with the julia extension.\n\n\n\nIf you use an extension that makes your work on the HMT project easier, share your tips with other participants!"
+  },
+  {
+    "objectID": "tech/vscode/other/index.html#slide-shows",
+    "href": "tech/vscode/other/index.html#slide-shows",
+    "title": "More extensions for editing with VS Code",
+    "section": "",
+    "text": "In our meetings this summer, you’ll see slide shows running in VS Code. If you want to write markdown content and run a slide show from it, explore the vscode-reveal extension or the marp-vscode extension."
+  },
+  {
+    "objectID": "tech/vscode/other/index.html#using-julia-in-vs-code",
+    "href": "tech/vscode/other/index.html#using-julia-in-vs-code",
+    "title": "More extensions for editing with VS Code",
+    "section": "",
+    "text": "You can run the same code we use in our validating notebooks in VS Code with the julia extension."
+  },
+  {
+    "objectID": "tech/vscode/other/index.html#others",
+    "href": "tech/vscode/other/index.html#others",
+    "title": "More extensions for editing with VS Code",
+    "section": "",
+    "text": "If you use an extension that makes your work on the HMT project easier, share your tips with other participants!"
+  },
+  {
+    "objectID": "tech/vscode/index.html",
+    "href": "tech/vscode/index.html",
+    "title": "Visual Studio Code",
+    "section": "",
+    "text": "Download and install Visual Studio Code for your operating system\n\n\n\n\nVisual Studio Code has a plethora of extensions you can add for specific kinds of editing. To add an extension, first select from the column of icons on the far left of your VS Code window the “Extensions” icon that looks like four puzzle pieces (illustrated here). Then search for the name of the extension you want to add. (Here we have searched for “Scholarly XML”.)\n\n\n\nExtensions mode\n\n\nWe will use three extensions in our editing:\n\nLive Share\nScholarly XML\nRainbow CSV\n\nFollow the links below for details on installing and configuring each extension."
+  },
+  {
+    "objectID": "tech/vscode/index.html#install-visual-studio-code",
+    "href": "tech/vscode/index.html#install-visual-studio-code",
+    "title": "Visual Studio Code",
+    "section": "",
+    "text": "Download and install Visual Studio Code for your operating system"
+  },
+  {
+    "objectID": "tech/vscode/index.html#installing-extensions",
+    "href": "tech/vscode/index.html#installing-extensions",
+    "title": "Visual Studio Code",
+    "section": "",
+    "text": "Visual Studio Code has a plethora of extensions you can add for specific kinds of editing. To add an extension, first select from the column of icons on the far left of your VS Code window the “Extensions” icon that looks like four puzzle pieces (illustrated here). Then search for the name of the extension you want to add. (Here we have searched for “Scholarly XML”.)\n\n\n\nExtensions mode\n\n\nWe will use three extensions in our editing:\n\nLive Share\nScholarly XML\nRainbow CSV\n\nFollow the links below for details on installing and configuring each extension."
+  }
+]

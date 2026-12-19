@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: quarto_build
+
+
+metadata:
+  date: today
+  
+execute:
+  freeze: auto
+date: last-modified  
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    toc: true
+
+website:
+  title: "hmt-editors-guide"
+  page-footer:
+    center: "`hmt-editors-guide`, website last updated {{< meta date >}}"
+
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Home"
+        file: index.qmd        
+     
+    right:
+      - icon: person-circle
+        menu:
+          - text: "hmt-editors-guide on github"
+            href: https://github.com/homermultitext/hmt-editors-guide
+        aria-label: Home 
+  
